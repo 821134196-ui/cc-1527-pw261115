@@ -1,0 +1,42 @@
+{
+ "fixed": {
+  "avg": 0.0,
+  "bucket_interval": [
+   1790000760000,
+   1790000820000
+  ],
+  "classification": "observed_zero_with_one_missing_native_slot",
+  "count": 5,
+  "min": 0.0,
+  "missing_slot_ms": 1790000780000,
+  "source": "recovery_checkpoint_snapshot",
+  "source_seqs": [
+   316,
+   320,
+   327,
+   331,
+   335
+  ],
+  "zero_seen": true
+ },
+ "hybrid": {
+  "avg": 0.0,
+  "bucket_interval": [
+   1790000760000,
+   1790000820000
+  ],
+  "classification": "observed_zero_with_one_missing_native_slot",
+  "count": 5,
+  "min": 0.0,
+  "missing_slot_ms": 1790000780000,
+  "source": "recovery_checkpoint_snapshot",
+  "source_seqs": [
+   316,
+   320,
+   327,
+   331,
+   335
+  ],
+  "zero_seen": true
+ }
+}

@@ -1,0 +1,1004 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "actual": 727,
+   "cid": "C01",
+   "detail": "727 records (720 samples + 7 control/anchor)",
+   "expected": 727,
+   "name": "scenario record trace loaded",
+   "passed": true
+  },
+  {
+   "actual": 0,
+   "cid": "C02",
+   "detail": "max correction error 0 ms over 720 samples",
+   "expected": "<=50ms",
+   "name": "drift correction aligns every sample to ground truth",
+   "passed": true
+  },
+  {
+   "actual": {
+    "errors_over_50ms": [],
+    "max_correction_error_ms": 0,
+    "samples_checked": 720,
+    "samples_misbucketed_after_correction": 0,
+    "samples_misbucketed_without_correction": 192
+   },
+   "cid": "C03",
+   "detail": "uncorrected mis-buckets=192; after correction=0",
+   "expected": "raw>0, corrected=0",
+   "name": "clock drift would mis-bucket uncorrected timestamps",
+   "passed": true
+  },
+  {
+   "actual": {
+    "explicitly_dropped": 470,
+    "in_aggregate_bucket": 250,
+    "pinned_raw": 0,
+    "unaccounted": 0
+   },
+   "cid": "C04-fixed",
+   "detail": "counts={'pinned_raw': 0, 'in_aggregate_bucket': 250, 'explicitly_dropped': 470, 'unaccounted': 0}",
+   "expected": "unaccounted=0",
+   "name": "fixed: every metric seq accounted",
+   "passed": true
+  },
+  {
+   "actual": {
+    "explicitly_dropped": 173,
+    "in_aggregate_bucket": 171,
+    "pinned_raw": 376,
+    "unaccounted": 0
+   },
+   "cid": "C04-hybrid",
+   "detail": "counts={'pinned_raw': 376, 'in_aggregate_bucket': 171, 'explicitly_dropped': 173, 'unaccounted': 0}",
+   "expected": "unaccounted=0",
+   "name": "hybrid: every metric seq accounted",
+   "passed": true
+  },
+  {
+   "actual": [
+    "DROP-0023"
+   ],
+   "cid": "C05",
+   "detail": "eviction entries for cpu [1790000280000,1790000340000): 1; pre spike seqs [122, 126, 130] lost=[122, 126, 130]; trigger times rel=[1100000]",
+   "expected": "ledger entry covering [122, 126, 130]",
+   "name": "fixed: pre-failure spike bucket explicitly evicted under disk pressure",
+   "passed": true
+  },
+  {
+   "actual": [
+    1100000
+   ],
+   "cid": "C06",
+   "detail": "earliest trigger rel=1100000 ms; recovery rel=1100000 ms",
+   "expected": "<= 1100000ms",
+   "name": "fixed: pre-spike drop happened at/before network recovery",
+   "passed": true
+  },
+  {
+   "actual": {
+    "lost": [],
+    "pinned": [
+     122,
+     126,
+     130
+    ]
+   },
+   "cid": "C07",
+   "detail": "pre seqs pinned=[122, 126, 130]; pre seqs in ledger lost=[]",
+   "expected": "all [122, 126, 130] pinned",
+   "name": "hybrid: pre-failure spike kept pointwise (not dropped)",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A001",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790000310000,
+     "evidence_intervals": [
+      [
+       1790000280000,
+       1790000310000
+      ]
+     ],
+     "evidence_seqs": [
+      122,
+      126,
+      130
+     ],
+     "message": "CPU short spike at/above 85% for >=2 native samples [pointwise 3 samples, peak=98]",
+     "metric": "cpu.usage_pct",
+     "resolution": "point",
+     "resolutions": [
+      "point"
+     ],
+     "rule_id": "cpu_spike",
+     "severity": "critical",
+     "start_ms": 1790000280000,
+     "value": 98.0
+    }
+   ],
+   "cid": "C08",
+   "detail": "cpu_spike pre alerts=[(300000, [122, 126, 130], 'point')]",
+   "expected": "one point alert evidence=[122, 126, 130]",
+   "name": "hybrid alerts PRE-failure CPU spike with exact evidence",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A005",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790001160000,
+     "evidence_intervals": [
+      [
+       1790001130000,
+       1790001160000
+      ]
+     ],
+     "evidence_seqs": [
+      463,
+      467,
+      471
+     ],
+     "message": "CPU short spike at/above 85% for >=2 native samples [pointwise 3 samples, peak=99]",
+     "metric": "cpu.usage_pct",
+     "resolution": "point",
+     "resolutions": [
+      "point"
+     ],
+     "rule_id": "cpu_spike",
+     "severity": "critical",
+     "start_ms": 1790001130000,
+     "value": 99.0
+    }
+   ],
+   "cid": "C09",
+   "detail": "cpu_spike post alerts=[(1150000, [463, 467, 471])]",
+   "expected": "evidence=[463, 467, 471]",
+   "name": "hybrid alerts POST-recovery CPU spike with exact evidence",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A003",
+     "cause": "source_gap",
+     "drop_refs": [],
+     "end_ms": 1790000670000,
+     "evidence_intervals": [
+      [
+       1790000640000,
+       1790000670000
+      ]
+     ],
+     "evidence_seqs": [],
+     "message": "3 expected heartbeat slot(s) absent at native 10s cadence; no zero-filling applied",
+     "metric": "node.heartbeat",
+     "resolution": "coverage",
+     "resolutions": [
+      "coverage"
+     ],
+     "rule_id": "heartbeat_missing",
+     "severity": "critical",
+     "start_ms": 1790000640000,
+     "value": null
+    }
+   ],
+   "cid": "C10",
+   "detail": "heartbeat alerts=[(660000, 690000, 'source_gap')]",
+   "expected": "source_gap [660000,690000)",
+   "name": "hybrid detects the real heartbeat slot gap (660-690s), not zero-fill",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A006",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790001150000,
+     "evidence_intervals": [
+      [
+       1790001140000,
+       1790001150000
+      ]
+     ],
+     "evidence_seqs": [
+      469
+     ],
+     "message": "network transmit error burst (>=5 in one interval) [pointwise 1 samples, peak=7]",
+     "metric": "net.tx_errors",
+     "resolution": "point",
+     "resolutions": [
+      "point"
+     ],
+     "rule_id": "tx_errors_burst",
+     "severity": "warning",
+     "start_ms": 1790001140000,
+     "value": 7.0
+    }
+   ],
+   "cid": "C11",
+   "detail": "tx alerts evidence=[[469]]",
+   "expected": "contains peak seq 469",
+   "name": "hybrid alerts the tx error burst via retained point",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A002",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790000750000,
+     "evidence_intervals": [
+      [
+       1790000460000,
+       1790000750000
+      ]
+     ],
+     "evidence_seqs": [
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252,
+      256,
+      261,
+      265,
+      269,
+      272,
+      275,
+      278,
+      283,
+      287,
+      291,
+      295,
+      299,
+      303,
+      307
+     ],
+     "message": "rootfs usage at/above 95% for >=2 samples [pointwise 29 samples, peak=100]",
+     "metric": "disk.used_pct",
+     "resolution": "point",
+     "resolutions": [
+      "point"
+     ],
+     "rule_id": "disk_critical",
+     "severity": "critical",
+     "start_ms": 1790000460000,
+     "value": 100.0
+    },
+    {
+     "alert_id": "A004",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790001840000,
+     "evidence_intervals": [
+      [
+       1790001050000,
+       1790001220000
+      ],
+      [
+       1790001180000,
+       1790001240000
+      ],
+      [
+       1790001240000,
+       1790001300000
+      ],
+      [
+       1790001300000,
+       1790001360000
+      ],
+      [
+       1790001360000,
+       1790001420000
+      ],
+      [
+       1790001420000,
+       1790001480000
+      ],
+      [
+       1790001480000,
+       1790001540000
+      ],
+      [
+       1790001540000,
+       1790001600000
+      ],
+      [
+       1790001600000,
+       1790001660000
+      ],
+      [
+       1790001660000,
+       1790001720000
+      ],
+      [
+       1790001720000,
+       1790001780000
+      ],
+      [
+       1790001780000,
+       1790001840000
+      ]
+     ],
+     "evidence_seqs": [
+      431,
+      435,
+      439,
+      444,
+      448,
+      452,
+      456,
+      460,
+      464,
+      468,
+      472,
+      476,
+      480,
+      484,
+      488,
+      492,
+      496,
+      500,
+      504,
+      508,
+      512,
+      516,
+      520,
+      524,
+      528,
+      532,
+      536,
+      540,
+      544,
+      548,
+      552,
+      556,
+      560,
+      564,
+      568,
+      572,
+      576,
+      580,
+      584,
+      588,
+      592,
+      596,
+      600,
+      605,
+      609,
+      613,
+      617,
+      621,
+      625,
+      629,
+      633,
+      637,
+      641,
+      645,
+      649,
+      653,
+      657,
+      661,
+      665,
+      669,
+      673,
+      677,
+      681,
+      685,
+      689,
+      693,
+      697,
+      701,
+      705,
+      709,
+      713,
+      717,
+      721,
+      725
+     ],
+     "message": "rootfs usage at/above 95% for >=2 samples [pointwise 17 samples, peak=99.9] [merged point+bucket evidence]",
+     "metric": "disk.used_pct",
+     "resolution": "point",
+     "resolutions": [
+      "bucket_avg",
+      "point"
+     ],
+     "rule_id": "disk_critical",
+     "severity": "critical",
+     "start_ms": 1790001050000,
+     "value": 99.9
+    }
+   ],
+   "cid": "C12",
+   "detail": "disk alerts=[(480000, 770000, 'point'), (1070000, 1860000, 'point')]",
+   "expected": "onset <= 480000ms",
+   "name": "hybrid disk-critical alert covers the 480s onset",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A001",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790000310000,
+     "evidence_intervals": [
+      [
+       1790000280000,
+       1790000310000
+      ]
+     ],
+     "evidence_seqs": [
+      122,
+      126,
+      130
+     ],
+     "message": "CPU short spike at/above 85% for >=2 native samples [pointwise 3 samples, peak=98]",
+     "metric": "cpu.usage_pct",
+     "resolution": "point",
+     "resolutions": [
+      "point"
+     ],
+     "rule_id": "cpu_spike",
+     "severity": "critical",
+     "start_ms": 1790000280000,
+     "value": 98.0
+    },
+    {
+     "alert_id": "A002",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790001120000,
+     "evidence_intervals": [
+      [
+       1790000460000,
+       1790000750000
+      ],
+      [
+       1790000460000,
+       1790000520000
+      ],
+      [
+       1790000520000,
+       1790000580000
+      ],
+      [
+       1790000580000,
+       1790000640000
+      ],
+      [
+       1790000640000,
+       1790000700000
+      ],
+      [
+       1790000700000,
+       1790000760000
+      ],
+      [
+       1790000760000,
+       1790000820000
+      ],
+      [
+       1790000820000,
+       1790000880000
+      ],
+      [
+       1790000880000,
+       1790000940000
+      ],
+      [
+       1790000940000,
+       1790001000000
+      ],
+      [
+       1790001000000,
+       1790001060000
+      ],
+      [
+       1790001060000,
+       1790001120000
+      ],
+      [
+       1790001050000,
+       1790001080000
+      ]
+     ],
+     "evidence_seqs": [
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252,
+      256,
+      261,
+      265,
+      269,
+      272,
+      275,
+      278,
+      283,
+      287,
+      291,
+      295,
+      299,
+      303,
+      307,
+      311,
+      315,
+      319,
+      323,
+      326,
+      330,
+      334,
+      338,
+      343,
+      347,
+      351,
+      355,
+      359,
+      363,
+      367,
+      371,
+      375,
+      379,
+      383,
+      387,
+      391,
+      395,
+      399,
+      403,
+      407,
+      411,
+      415,
+      419,
+      423,
+      427,
+      431,
+      435,
+      439
+     ],
+     "message": "rootfs usage at/above 95% for >=2 samples [pointwise 29 samples, peak=100] [merged point+bucket evidence]",
+     "metric": "disk.used_pct",
+     "resolution": "point",
+     "resolutions": [
+      "bucket_avg",
+      "point"
+     ],
+     "rule_id": "disk_critical",
+     "severity": "critical",
+     "start_ms": 1790000460000,
+     "value": 100.0
+    },
+    {
+     "alert_id": "A003",
+     "cause": "source_gap",
+     "drop_refs": [],
+     "end_ms": 1790000670000,
+     "evidence_intervals": [
+      [
+       1790000640000,
+       1790000670000
+      ]
+     ],
+     "evidence_seqs": [],
+     "message": "3 expected heartbeat slot(s) absent at native 10s cadence; no zero-filling applied",
+     "metric": "node.heartbeat",
+     "resolution": "coverage",
+     "resolutions": [
+      "coverage"
+     ],
+     "rule_id": "heartbeat_missing",
+     "severity": "critical",
+     "start_ms": 1790000640000,
+     "value": null
+    }
+   ],
+   "cid": "C13",
+   "detail": "recovery rules=[('cpu_spike', 'source_anomaly', 300000), ('disk_critical', 'source_anomaly', 480000), ('heartbeat_missing', 'source_gap', 660000)]",
+   "expected": "cpu_spike pre + heartbeat source_gap at recovery",
+   "name": "hybrid recovery checkpoint already carries pre-spike + heartbeat gap",
+   "passed": true
+  },
+  {
+   "actual": {
+    "final": [],
+    "recovery": []
+   },
+   "cid": "C14",
+   "detail": "final cpu alerts=0; recovery cpu alerts=0; pre bucket avg=None",
+   "expected": "0 cpu spike alerts",
+   "name": "fixed downsampling misses BOTH short CPU spikes (avg dilution + eviction)",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A001",
+     "cause": "retention_gap",
+     "drop_refs": [
+      "DROP-0006",
+      "DROP-0010",
+      "DROP-0014",
+      "DROP-0018",
+      "DROP-0022",
+      "DROP-0026",
+      "DROP-0030",
+      "DROP-0035",
+      "DROP-0039",
+      "DROP-0043",
+      "DROP-0047",
+      "DROP-0051",
+      "DROP-0055",
+      "DROP-0059",
+      "DROP-0063",
+      "DROP-0067",
+      "DROP-0071",
+      "DROP-0075",
+      "DROP-0079"
+     ],
+     "end_ms": 1790001120000,
+     "evidence_intervals": [
+      [
+       1789999980000,
+       1790000040000
+      ],
+      [
+       1790000040000,
+       1790000100000
+      ],
+      [
+       1790000100000,
+       1790000160000
+      ],
+      [
+       1790000160000,
+       1790000220000
+      ],
+      [
+       1790000220000,
+       1790000280000
+      ],
+      [
+       1790000280000,
+       1790000340000
+      ],
+      [
+       1790000340000,
+       1790000400000
+      ],
+      [
+       1790000400000,
+       1790000460000
+      ],
+      [
+       1790000460000,
+       1790000520000
+      ],
+      [
+       1790000520000,
+       1790000580000
+      ],
+      [
+       1790000580000,
+       1790000640000
+      ],
+      [
+       1790000640000,
+       1790000700000
+      ],
+      [
+       1790000700000,
+       1790000760000
+      ],
+      [
+       1790000760000,
+       1790000820000
+      ],
+      [
+       1790000820000,
+       1790000880000
+      ],
+      [
+       1790000880000,
+       1790000940000
+      ],
+      [
+       1790000940000,
+       1790001000000
+      ],
+      [
+       1790001000000,
+       1790001060000
+      ],
+      [
+       1790001060000,
+       1790001120000
+      ]
+     ],
+     "evidence_seqs": [],
+     "message": "heartbeat series absent over 19 60s bucket(s); classified as retention_gap via drop ledger",
+     "metric": "node.heartbeat",
+     "resolution": "bucket_avg",
+     "resolutions": [
+      "bucket_avg",
+      "coverage"
+     ],
+     "rule_id": "heartbeat_missing",
+     "severity": "critical",
+     "start_ms": 1789999980000,
+     "value": null
+    }
+   ],
+   "cid": "C15",
+   "detail": "source-gap alerts=0; retention-gap alerts=[(0, 1140000, ['DROP-0006', 'DROP-0010', 'DROP-0014', 'DROP-0018', 'DROP-0022', 'DROP-0026', 'DROP-0030', 'DROP-0035', 'DROP-0039', 'DROP-0043', 'DROP-0047', 'DROP-0051', 'DROP-0055', 'DROP-0059', 'DROP-0063', 'DROP-0067', 'DROP-0071', 'DROP-0075', 'DROP-0079'])]",
+   "expected": "0 source gaps; >=1 retention_gap with ledger refs",
+   "name": "fixed cannot see the 30s heartbeat hole at 60s avg resolution; its heartbeat gaps are classified as our own eviction",
+   "passed": true
+  },
+  {
+   "actual": [
+    {
+     "alert_id": "A002",
+     "cause": "source_anomaly",
+     "drop_refs": [],
+     "end_ms": 1790001120000,
+     "evidence_intervals": [
+      [
+       1790000460000,
+       1790000520000
+      ],
+      [
+       1790000520000,
+       1790000580000
+      ],
+      [
+       1790000580000,
+       1790000640000
+      ],
+      [
+       1790000640000,
+       1790000700000
+      ],
+      [
+       1790000700000,
+       1790000760000
+      ],
+      [
+       1790000760000,
+       1790000820000
+      ],
+      [
+       1790000820000,
+       1790000880000
+      ],
+      [
+       1790000880000,
+       1790000940000
+      ],
+      [
+       1790000940000,
+       1790001000000
+      ],
+      [
+       1790001000000,
+       1790001060000
+      ],
+      [
+       1790001060000,
+       1790001120000
+      ]
+     ],
+     "evidence_seqs": [
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252,
+      256,
+      261,
+      265,
+      269,
+      272,
+      275,
+      278,
+      283,
+      287,
+      291,
+      295,
+      299,
+      303,
+      307,
+      311,
+      315,
+      319,
+      323,
+      326,
+      330,
+      334,
+      338,
+      343,
+      347,
+      351,
+      355,
+      359,
+      363,
+      367,
+      371,
+      375,
+      379,
+      383,
+      387,
+      391,
+      395,
+      399,
+      403,
+      407,
+      411,
+      415,
+      419,
+      423,
+      427,
+      431,
+      435,
+      439
+     ],
+     "message": "rootfs usage at/above 95% for >=2 samples [60s bucket avg crossing, 11 bucket(s), peak avg=99.7833]",
+     "metric": "disk.used_pct",
+     "resolution": "bucket_avg",
+     "resolutions": [
+      "bucket_avg"
+     ],
+     "rule_id": "disk_critical",
+     "severity": "critical",
+     "start_ms": 1790000460000,
+     "value": 99.78333333333335
+    }
+   ],
+   "cid": "C16",
+   "detail": "fixed recovery disk=[(480000, 1140000, 'bucket_avg')]",
+   "expected": "disk_critical episode near 480s onset",
+   "name": "fixed still alerts the SUSTAINED disk condition at recovery",
+   "passed": true
+  },
+  {
+   "actual": {
+    "fixed": {
+     "avg": 0.0,
+     "bucket_interval": [
+      1790000760000,
+      1790000820000
+     ],
+     "classification": "observed_zero_with_one_missing_native_slot",
+     "count": 5,
+     "min": 0.0,
+     "missing_slot_ms": 1790000780000,
+     "source": "recovery_checkpoint_snapshot",
+     "source_seqs": [
+      316,
+      320,
+      327,
+      331,
+      335
+     ],
+     "zero_seen": true
+    },
+    "hybrid": {
+     "avg": 0.0,
+     "bucket_interval": [
+      1790000760000,
+      1790000820000
+     ],
+     "classification": "observed_zero_with_one_missing_native_slot",
+     "count": 5,
+     "min": 0.0,
+     "missing_slot_ms": 1790000780000,
+     "source": "recovery_checkpoint_snapshot",
+     "source_seqs": [
+      316,
+      320,
+      327,
+      331,
+      335
+     ],
+     "zero_seen": true
+    }
+   },
+   "cid": "C17",
+   "detail": "fixed=observed_zero_with_one_missing_native_slot count=5 avg=0.0; hybrid count=5 avg=0.0",
+   "expected": "count=5 (one missing slot), avg=0 observed zero",
+   "name": "true zero stays distinct from missing slot (tx bucket at t=800 gap)",
+   "passed": true
+  },
+  {
+   "actual": {
+    "post_spike": {
+     "alert_threshold": 85.0,
+     "avg_crosses_threshold": false,
+     "bucket_avg": 65.72,
+     "bucket_interval_ms": [
+      1790001120000,
+      1790001180000
+     ],
+     "bucket_max": 99.0,
+     "sample_count": 6,
+     "spike_peak": 99.0
+    },
+    "pre_spike": {
+     "alert_threshold": 85.0,
+     "avg_crosses_threshold": false,
+     "bucket_avg": 61.85,
+     "bucket_interval_ms": [
+      1790000280000,
+      1790000340000
+     ],
+     "bucket_max": 98.0,
+     "sample_count": 6,
+     "spike_peak": 98.0
+    }
+   },
+   "cid": "C19",
+   "detail": "pre bucket avg=61.85 (peak 98.0); post bucket avg=65.72 (peak 99.0); threshold=85; bucket counts 6/6",
+   "expected": "both avgs < 85 while raw peaks >= 85",
+   "name": "plain 60s averaging mathematically hides both spikes below threshold",
+   "passed": true
+  },
+  {
+   "actual": {
+    "fixed_pre_bucket_present": false,
+    "hybrid_pre_delivered": [
+     122,
+     126,
+     130
+    ]
+   },
+   "cid": "C18",
+   "detail": "hybrid recovery pinned contains pre=[122, 126, 130]; fixed recovery cpu bucket keys=['1790000460000-1790000520000', '1790000520000-1790000580000', '1790000580000-1790000640000', '1790000640000-1790000700000', '1790000700000-1790000760000', '1790000760000-1790000820000', '1790000820000-1790000880000', '1790000880000-1790000940000', '1790000940000-1790001000000', '1790001000000-1790001060000', '1790001060000-1790001120000']",
+   "expected": "hybrid delivers pre seqs; fixed recovery lacks pre bucket key",
+   "name": "recovery delivery: hybrid ships pre-spike raw points; fixed has no pre-spike bucket (evicted)",
+   "passed": true
+  }
+ ],
+ "failed": 0,
+ "passed": 20,
+ "total_checks": 20
+}

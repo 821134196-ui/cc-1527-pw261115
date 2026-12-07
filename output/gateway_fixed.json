@@ -1,0 +1,34 @@
+[
+ {
+  "batch_id": "BATCH-001",
+  "bytes": 9138,
+  "counts": {
+   "bucket_records": 45,
+   "metrics": [
+    "cpu.usage_pct",
+    "disk.used_pct",
+    "net.tx_errors",
+    "node.heartbeat"
+   ],
+   "pinned_points": 0
+  },
+  "phase": "recovery",
+  "trigger_t_ms": 1790001080000
+ },
+ {
+  "batch_id": "BATCH-002",
+  "bytes": 9108,
+  "counts": {
+   "bucket_records": 45,
+   "metrics": [
+    "cpu.usage_pct",
+    "disk.used_pct",
+    "net.tx_errors",
+    "node.heartbeat"
+   ],
+   "pinned_points": 0
+  },
+  "phase": "final",
+  "trigger_t_ms": 1790001780000
+ }
+]

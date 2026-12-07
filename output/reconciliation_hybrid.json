@@ -1,0 +1,2408 @@
+{
+ "compaction_entries": [
+  {
+   "drop_id": "DROP-0001",
+   "range": [
+    1789999980000,
+    1790000620000
+   ],
+   "records": 256
+  },
+  {
+   "drop_id": "DROP-0002",
+   "range": [
+    1790000620000,
+    1790001080000
+   ],
+   "records": 180
+  },
+  {
+   "drop_id": "DROP-0034",
+   "range": [
+    1790001080000,
+    1790001790000
+   ],
+   "records": 284
+  }
+ ],
+ "counts": {
+  "explicitly_dropped": 173,
+  "in_aggregate_bucket": 171,
+  "pinned_raw": 376,
+  "unaccounted": 0
+ },
+ "dropped_seq_rows": [
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 2,
+   "t_ms": 1789999980000,
+   "value": 33.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 3,
+   "t_ms": 1789999980000,
+   "value": 70.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 4,
+   "t_ms": 1789999980000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 6,
+   "t_ms": 1789999990000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 7,
+   "t_ms": 1789999990000,
+   "value": 70.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 8,
+   "t_ms": 1789999990000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 10,
+   "t_ms": 1790000000000,
+   "value": 34.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 11,
+   "t_ms": 1790000000000,
+   "value": 70.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 12,
+   "t_ms": 1790000000000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 14,
+   "t_ms": 1790000010000,
+   "value": 37.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 15,
+   "t_ms": 1790000010000,
+   "value": 70.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 16,
+   "t_ms": 1790000010000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 18,
+   "t_ms": 1790000020000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 19,
+   "t_ms": 1790000020000,
+   "value": 70.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 20,
+   "t_ms": 1790000020000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 22,
+   "t_ms": 1790000030000,
+   "value": 38.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 23,
+   "t_ms": 1790000030000,
+   "value": 70.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 24,
+   "t_ms": 1790000030000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 26,
+   "t_ms": 1790000040000,
+   "value": 38.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 27,
+   "t_ms": 1790000040000,
+   "value": 70.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 28,
+   "t_ms": 1790000040000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 30,
+   "t_ms": 1790000050000,
+   "value": 36.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 31,
+   "t_ms": 1790000050000,
+   "value": 70.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 32,
+   "t_ms": 1790000050000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 34,
+   "t_ms": 1790000060000,
+   "value": 39.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 35,
+   "t_ms": 1790000060000,
+   "value": 71.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 36,
+   "t_ms": 1790000060000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 38,
+   "t_ms": 1790000070000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 39,
+   "t_ms": 1790000070000,
+   "value": 71.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 40,
+   "t_ms": 1790000070000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 42,
+   "t_ms": 1790000080000,
+   "value": 37.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 43,
+   "t_ms": 1790000080000,
+   "value": 71.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 44,
+   "t_ms": 1790000080000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 46,
+   "t_ms": 1790000090000,
+   "value": 38.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 47,
+   "t_ms": 1790000090000,
+   "value": 71.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 48,
+   "t_ms": 1790000090000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 50,
+   "t_ms": 1790000100000,
+   "value": 36.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 51,
+   "t_ms": 1790000100000,
+   "value": 71.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 52,
+   "t_ms": 1790000100000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 54,
+   "t_ms": 1790000110000,
+   "value": 37.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 55,
+   "t_ms": 1790000110000,
+   "value": 71.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 56,
+   "t_ms": 1790000110000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 58,
+   "t_ms": 1790000120000,
+   "value": 35.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 59,
+   "t_ms": 1790000120000,
+   "value": 71.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 60,
+   "t_ms": 1790000120000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 62,
+   "t_ms": 1790000130000,
+   "value": 33.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 63,
+   "t_ms": 1790000130000,
+   "value": 71.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 64,
+   "t_ms": 1790000130000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 66,
+   "t_ms": 1790000140000,
+   "value": 36.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 67,
+   "t_ms": 1790000140000,
+   "value": 71.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 68,
+   "t_ms": 1790000140000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 70,
+   "t_ms": 1790000150000,
+   "value": 33.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 71,
+   "t_ms": 1790000150000,
+   "value": 72.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 72,
+   "t_ms": 1790000150000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 74,
+   "t_ms": 1790000160000,
+   "value": 34.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 75,
+   "t_ms": 1790000160000,
+   "value": 72.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 76,
+   "t_ms": 1790000160000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 78,
+   "t_ms": 1790000170000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 79,
+   "t_ms": 1790000170000,
+   "value": 72.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 80,
+   "t_ms": 1790000170000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 82,
+   "t_ms": 1790000180000,
+   "value": 31.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 83,
+   "t_ms": 1790000180000,
+   "value": 72.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 84,
+   "t_ms": 1790000180000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 86,
+   "t_ms": 1790000190000,
+   "value": 33.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 87,
+   "t_ms": 1790000190000,
+   "value": 72.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 88,
+   "t_ms": 1790000190000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 90,
+   "t_ms": 1790000200000,
+   "value": 33.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 91,
+   "t_ms": 1790000200000,
+   "value": 72.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 92,
+   "t_ms": 1790000200000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 94,
+   "t_ms": 1790000210000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 95,
+   "t_ms": 1790000210000,
+   "value": 72.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 96,
+   "t_ms": 1790000210000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 98,
+   "t_ms": 1790000220000,
+   "value": 31.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 99,
+   "t_ms": 1790000220000,
+   "value": 72.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 100,
+   "t_ms": 1790000220000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 102,
+   "t_ms": 1790000230000,
+   "value": 33.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 103,
+   "t_ms": 1790000230000,
+   "value": 73.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 104,
+   "t_ms": 1790000230000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 106,
+   "t_ms": 1790000240000,
+   "value": 29.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 107,
+   "t_ms": 1790000240000,
+   "value": 73.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 108,
+   "t_ms": 1790000240000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 179,
+   "t_ms": 1790000420000,
+   "value": 38.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 180,
+   "t_ms": 1790000420000,
+   "value": 90.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 181,
+   "t_ms": 1790000420000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 310,
+   "t_ms": 1790000750000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 311,
+   "t_ms": 1790000750000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 312,
+   "t_ms": 1790000750000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 314,
+   "t_ms": 1790000760000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 315,
+   "t_ms": 1790000760000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 316,
+   "t_ms": 1790000760000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 318,
+   "t_ms": 1790000770000,
+   "value": 36.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 319,
+   "t_ms": 1790000770000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 320,
+   "t_ms": 1790000770000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 322,
+   "t_ms": 1790000780000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 323,
+   "t_ms": 1790000780000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 325,
+   "t_ms": 1790000790000,
+   "value": 39.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 326,
+   "t_ms": 1790000790000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 327,
+   "t_ms": 1790000790000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 329,
+   "t_ms": 1790000800000,
+   "value": 37.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 330,
+   "t_ms": 1790000800000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 331,
+   "t_ms": 1790000800000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 333,
+   "t_ms": 1790000810000,
+   "value": 38.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 334,
+   "t_ms": 1790000810000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 335,
+   "t_ms": 1790000810000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 337,
+   "t_ms": 1790000820000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 338,
+   "t_ms": 1790000820000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 339,
+   "t_ms": 1790000820000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 342,
+   "t_ms": 1790000830000,
+   "value": 38.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 343,
+   "t_ms": 1790000830000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 344,
+   "t_ms": 1790000830000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 346,
+   "t_ms": 1790000840000,
+   "value": 35.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 347,
+   "t_ms": 1790000840000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 348,
+   "t_ms": 1790000840000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 350,
+   "t_ms": 1790000850000,
+   "value": 35.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 351,
+   "t_ms": 1790000850000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 352,
+   "t_ms": 1790000850000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 354,
+   "t_ms": 1790000860000,
+   "value": 35.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 355,
+   "t_ms": 1790000860000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 356,
+   "t_ms": 1790000860000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 358,
+   "t_ms": 1790000870000,
+   "value": 36.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 359,
+   "t_ms": 1790000870000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 360,
+   "t_ms": 1790000870000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 362,
+   "t_ms": 1790000880000,
+   "value": 34.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 363,
+   "t_ms": 1790000880000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 364,
+   "t_ms": 1790000880000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 366,
+   "t_ms": 1790000890000,
+   "value": 34.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 367,
+   "t_ms": 1790000890000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 368,
+   "t_ms": 1790000890000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 370,
+   "t_ms": 1790000900000,
+   "value": 35.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 371,
+   "t_ms": 1790000900000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 372,
+   "t_ms": 1790000900000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 374,
+   "t_ms": 1790000910000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 375,
+   "t_ms": 1790000910000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 376,
+   "t_ms": 1790000910000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 378,
+   "t_ms": 1790000920000,
+   "value": 31.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 379,
+   "t_ms": 1790000920000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 380,
+   "t_ms": 1790000920000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 382,
+   "t_ms": 1790000930000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 383,
+   "t_ms": 1790000930000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 384,
+   "t_ms": 1790000930000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 386,
+   "t_ms": 1790000940000,
+   "value": 33.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 387,
+   "t_ms": 1790000940000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 388,
+   "t_ms": 1790000940000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 390,
+   "t_ms": 1790000950000,
+   "value": 32.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 391,
+   "t_ms": 1790000950000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 392,
+   "t_ms": 1790000950000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 394,
+   "t_ms": 1790000960000,
+   "value": 33.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 395,
+   "t_ms": 1790000960000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 396,
+   "t_ms": 1790000960000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 398,
+   "t_ms": 1790000970000,
+   "value": 32.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 399,
+   "t_ms": 1790000970000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 400,
+   "t_ms": 1790000970000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 402,
+   "t_ms": 1790000980000,
+   "value": 30.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 403,
+   "t_ms": 1790000980000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 404,
+   "t_ms": 1790000980000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 406,
+   "t_ms": 1790000990000,
+   "value": 30.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 407,
+   "t_ms": 1790000990000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 408,
+   "t_ms": 1790000990000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 410,
+   "t_ms": 1790001000000,
+   "value": 29.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 411,
+   "t_ms": 1790001000000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 412,
+   "t_ms": 1790001000000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 414,
+   "t_ms": 1790001010000,
+   "value": 30.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 415,
+   "t_ms": 1790001010000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 416,
+   "t_ms": 1790001010000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 418,
+   "t_ms": 1790001020000,
+   "value": 29.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 419,
+   "t_ms": 1790001020000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 420,
+   "t_ms": 1790001020000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 422,
+   "t_ms": 1790001030000,
+   "value": 31.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 423,
+   "t_ms": 1790001030000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 424,
+   "t_ms": 1790001030000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 426,
+   "t_ms": 1790001040000,
+   "value": 29.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 427,
+   "t_ms": 1790001040000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 428,
+   "t_ms": 1790001040000,
+   "value": 0.0
+  }
+ ],
+ "explicit_drop_entries": [
+  {
+   "bytes_freed": 169,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0003",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 169,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0004",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 152,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0005",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 152,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0006",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0007",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0008",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0009",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    48
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0010",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0011",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    50,
+    54,
+    58,
+    62,
+    66,
+    70
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0012",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    51,
+    55,
+    59,
+    63,
+    67,
+    71
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0013",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    52,
+    56,
+    60,
+    64,
+    68,
+    72
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0014",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 158,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0015",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    74,
+    78,
+    82,
+    86,
+    90,
+    94
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0016",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    75,
+    79,
+    83,
+    87,
+    91,
+    95
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0017",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    76,
+    80,
+    84,
+    88,
+    92,
+    96
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0018",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 3 source seq(s) lose their last representation",
+   "drop_id": "DROP-0019",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    98,
+    102,
+    106
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 176,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 3 source seq(s) lose their last representation",
+   "drop_id": "DROP-0020",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    99,
+    103,
+    107
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 3 source seq(s) lose their last representation",
+   "drop_id": "DROP-0021",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    100,
+    104,
+    108
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0022",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0023",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0024",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0025",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0026",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0027",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0028",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0029",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0030",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0031",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    179
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0032",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    180
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0033",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    181
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0035",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0036",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0037",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0038",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0039",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0040",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0041",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0042",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0043",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0044",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0045",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0046",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0047",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0048",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0049",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0050",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 145,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0051",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0052",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    310
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 164,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0053",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    311
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 1 source seq(s) lose their last representation",
+   "drop_id": "DROP-0054",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    312
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0055",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0056",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    314,
+    318,
+    322,
+    325,
+    329,
+    333
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0057",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    315,
+    319,
+    323,
+    326,
+    330,
+    334
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 155,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 5 source seq(s) lose their last representation",
+   "drop_id": "DROP-0058",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    316,
+    320,
+    327,
+    331,
+    335
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0059",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0060",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    337,
+    342,
+    346,
+    350,
+    354,
+    358
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0061",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    338,
+    343,
+    347,
+    351,
+    355,
+    359
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0062",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    339,
+    344,
+    348,
+    352,
+    356,
+    360
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0063",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0064",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    362,
+    366,
+    370,
+    374,
+    378,
+    382
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0065",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    363,
+    367,
+    371,
+    375,
+    379,
+    383
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0066",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    364,
+    368,
+    372,
+    376,
+    380,
+    384
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0067",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0068",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    386,
+    390,
+    394,
+    398,
+    402,
+    406
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0069",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    387,
+    391,
+    395,
+    399,
+    403,
+    407
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0070",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    388,
+    392,
+    396,
+    400,
+    404,
+    408
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0071",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 5 source seq(s) lose their last representation",
+   "drop_id": "DROP-0072",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    410,
+    414,
+    418,
+    422,
+    426
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 5 source seq(s) lose their last representation",
+   "drop_id": "DROP-0073",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    411,
+    415,
+    419,
+    423,
+    427
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 5 source seq(s) lose their last representation",
+   "drop_id": "DROP-0074",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    412,
+    416,
+    420,
+    424,
+    428
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0075",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0076",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0077",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0078",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0079",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0080",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 164,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0081",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 0 source seq(s) lose their last representation",
+   "drop_id": "DROP-0082",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  }
+ ],
+ "fully_accounted": true,
+ "total_metric_samples": 720
+}

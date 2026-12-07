@@ -1,0 +1,5160 @@
+{
+ "bucket_step_ms": 60000,
+ "description": "Clock drift with NTP step, 700s network outage, rootfs full, pre/post-failure short spikes, heartbeat source gaps, true-zero vs missing",
+ "drift_anchors": [
+  {
+   "dev_rel_s": 5.0,
+   "name": "sync_start",
+   "rate": 1.003,
+   "true_s": 0
+  },
+  {
+   "dev_rel_s": 707.1,
+   "name": "sync_mid",
+   "rate": 1.003,
+   "true_s": 700
+  },
+  {
+   "dev_rel_s": 827.55,
+   "name": "ntp_step_after",
+   "rate": 1.001,
+   "true_s": 850
+  },
+  {
+   "dev_rel_s": 1478.2,
+   "name": "sync_late",
+   "rate": 1.001,
+   "true_s": 1500
+  }
+ ],
+ "duration_s": 1800,
+ "expected": {
+  "clock_step_ms": 1790000830000,
+  "disk_critical_from_tick": 48,
+  "disk_critical_start_ms": 1790000460000,
+  "disk_full_marker_ms": 1790000620000,
+  "heartbeat_source_gaps": {
+   "intervals_ms": [
+    [
+     1790000640000,
+     1790000670000
+    ]
+   ],
+   "tick_indices_missing": [
+    66,
+    67,
+    68
+   ]
+  },
+  "missing_tx_slot_ms": 1790000780000,
+  "outage_window_ms": [
+   1790000380000,
+   1790001080000
+  ],
+  "post_spike": {
+   "metric": "cpu.usage_pct",
+   "seqs": [
+    463,
+    467,
+    471
+   ],
+   "t_end_ms": 1790001160000,
+   "t_start_ms": 1790001130000,
+   "tick_indices": [
+    115,
+    116,
+    117
+   ],
+   "values": [
+    91.0,
+    99.0,
+    94.0
+   ]
+  },
+  "pre_spike": {
+   "metric": "cpu.usage_pct",
+   "seqs": [
+    122,
+    126,
+    130
+   ],
+   "t_end_ms": 1790000320000,
+   "t_start_ms": 1790000280000,
+   "tick_indices": [
+    30,
+    31,
+    32
+   ],
+   "values": [
+    86.0,
+    98.0,
+    91.0
+   ]
+  },
+  "tx_burst": {
+   "peak_seq": [
+    469
+   ],
+   "seqs": [
+    465,
+    469,
+    473
+   ],
+   "ticks": [
+    115,
+    116,
+    117
+   ],
+   "values": [
+    3.0,
+    7.0,
+    2.0
+   ]
+  }
+ },
+ "grid_origin_ms": 1789999980000,
+ "native_step_ms": 10000,
+ "samples": [
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 2,
+   "t_true_ms": 1789999980000,
+   "value": 33.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 3,
+   "t_true_ms": 1789999980000,
+   "value": 70.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 4,
+   "t_true_ms": 1789999980000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 5,
+   "t_true_ms": 1789999980000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 6,
+   "t_true_ms": 1789999990000,
+   "value": 36.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 7,
+   "t_true_ms": 1789999990000,
+   "value": 70.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 8,
+   "t_true_ms": 1789999990000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 9,
+   "t_true_ms": 1789999990000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 10,
+   "t_true_ms": 1790000000000,
+   "value": 34.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 11,
+   "t_true_ms": 1790000000000,
+   "value": 70.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 12,
+   "t_true_ms": 1790000000000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 13,
+   "t_true_ms": 1790000000000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 14,
+   "t_true_ms": 1790000010000,
+   "value": 37.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 15,
+   "t_true_ms": 1790000010000,
+   "value": 70.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 16,
+   "t_true_ms": 1790000010000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 17,
+   "t_true_ms": 1790000010000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 18,
+   "t_true_ms": 1790000020000,
+   "value": 34.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 19,
+   "t_true_ms": 1790000020000,
+   "value": 70.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 20,
+   "t_true_ms": 1790000020000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 21,
+   "t_true_ms": 1790000020000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 22,
+   "t_true_ms": 1790000030000,
+   "value": 38.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 23,
+   "t_true_ms": 1790000030000,
+   "value": 70.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 24,
+   "t_true_ms": 1790000030000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 25,
+   "t_true_ms": 1790000030000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 26,
+   "t_true_ms": 1790000040000,
+   "value": 38.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 27,
+   "t_true_ms": 1790000040000,
+   "value": 70.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 28,
+   "t_true_ms": 1790000040000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 29,
+   "t_true_ms": 1790000040000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 30,
+   "t_true_ms": 1790000050000,
+   "value": 36.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 31,
+   "t_true_ms": 1790000050000,
+   "value": 70.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 32,
+   "t_true_ms": 1790000050000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 33,
+   "t_true_ms": 1790000050000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 34,
+   "t_true_ms": 1790000060000,
+   "value": 39.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 35,
+   "t_true_ms": 1790000060000,
+   "value": 71.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 36,
+   "t_true_ms": 1790000060000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 37,
+   "t_true_ms": 1790000060000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 38,
+   "t_true_ms": 1790000070000,
+   "value": 37.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 39,
+   "t_true_ms": 1790000070000,
+   "value": 71.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 40,
+   "t_true_ms": 1790000070000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 41,
+   "t_true_ms": 1790000070000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 42,
+   "t_true_ms": 1790000080000,
+   "value": 37.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 43,
+   "t_true_ms": 1790000080000,
+   "value": 71.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 44,
+   "t_true_ms": 1790000080000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 45,
+   "t_true_ms": 1790000080000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 46,
+   "t_true_ms": 1790000090000,
+   "value": 38.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 47,
+   "t_true_ms": 1790000090000,
+   "value": 71.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 48,
+   "t_true_ms": 1790000090000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 49,
+   "t_true_ms": 1790000090000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 50,
+   "t_true_ms": 1790000100000,
+   "value": 36.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 51,
+   "t_true_ms": 1790000100000,
+   "value": 71.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 52,
+   "t_true_ms": 1790000100000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 53,
+   "t_true_ms": 1790000100000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 54,
+   "t_true_ms": 1790000110000,
+   "value": 37.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 55,
+   "t_true_ms": 1790000110000,
+   "value": 71.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 56,
+   "t_true_ms": 1790000110000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 57,
+   "t_true_ms": 1790000110000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 58,
+   "t_true_ms": 1790000120000,
+   "value": 35.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 59,
+   "t_true_ms": 1790000120000,
+   "value": 71.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 60,
+   "t_true_ms": 1790000120000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 61,
+   "t_true_ms": 1790000120000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 62,
+   "t_true_ms": 1790000130000,
+   "value": 33.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 63,
+   "t_true_ms": 1790000130000,
+   "value": 71.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 64,
+   "t_true_ms": 1790000130000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 65,
+   "t_true_ms": 1790000130000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 66,
+   "t_true_ms": 1790000140000,
+   "value": 36.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 67,
+   "t_true_ms": 1790000140000,
+   "value": 71.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 68,
+   "t_true_ms": 1790000140000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 69,
+   "t_true_ms": 1790000140000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 70,
+   "t_true_ms": 1790000150000,
+   "value": 33.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 71,
+   "t_true_ms": 1790000150000,
+   "value": 72.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 72,
+   "t_true_ms": 1790000150000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 73,
+   "t_true_ms": 1790000150000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 74,
+   "t_true_ms": 1790000160000,
+   "value": 34.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 75,
+   "t_true_ms": 1790000160000,
+   "value": 72.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 76,
+   "t_true_ms": 1790000160000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 77,
+   "t_true_ms": 1790000160000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 78,
+   "t_true_ms": 1790000170000,
+   "value": 32.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 79,
+   "t_true_ms": 1790000170000,
+   "value": 72.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 80,
+   "t_true_ms": 1790000170000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 81,
+   "t_true_ms": 1790000170000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 82,
+   "t_true_ms": 1790000180000,
+   "value": 31.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 83,
+   "t_true_ms": 1790000180000,
+   "value": 72.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 84,
+   "t_true_ms": 1790000180000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 85,
+   "t_true_ms": 1790000180000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 86,
+   "t_true_ms": 1790000190000,
+   "value": 33.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 87,
+   "t_true_ms": 1790000190000,
+   "value": 72.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 88,
+   "t_true_ms": 1790000190000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 89,
+   "t_true_ms": 1790000190000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 90,
+   "t_true_ms": 1790000200000,
+   "value": 33.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 91,
+   "t_true_ms": 1790000200000,
+   "value": 72.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 92,
+   "t_true_ms": 1790000200000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 93,
+   "t_true_ms": 1790000200000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 94,
+   "t_true_ms": 1790000210000,
+   "value": 32.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 95,
+   "t_true_ms": 1790000210000,
+   "value": 72.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 96,
+   "t_true_ms": 1790000210000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 97,
+   "t_true_ms": 1790000210000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 98,
+   "t_true_ms": 1790000220000,
+   "value": 31.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 99,
+   "t_true_ms": 1790000220000,
+   "value": 72.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 100,
+   "t_true_ms": 1790000220000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 101,
+   "t_true_ms": 1790000220000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 102,
+   "t_true_ms": 1790000230000,
+   "value": 33.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 103,
+   "t_true_ms": 1790000230000,
+   "value": 73.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 104,
+   "t_true_ms": 1790000230000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 105,
+   "t_true_ms": 1790000230000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 106,
+   "t_true_ms": 1790000240000,
+   "value": 29.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 107,
+   "t_true_ms": 1790000240000,
+   "value": 73.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 108,
+   "t_true_ms": 1790000240000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 109,
+   "t_true_ms": 1790000240000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 110,
+   "t_true_ms": 1790000250000,
+   "value": 29.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 111,
+   "t_true_ms": 1790000250000,
+   "value": 73.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 112,
+   "t_true_ms": 1790000250000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 113,
+   "t_true_ms": 1790000250000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 114,
+   "t_true_ms": 1790000260000,
+   "value": 31.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 115,
+   "t_true_ms": 1790000260000,
+   "value": 73.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 116,
+   "t_true_ms": 1790000260000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 117,
+   "t_true_ms": 1790000260000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 118,
+   "t_true_ms": 1790000270000,
+   "value": 30.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 119,
+   "t_true_ms": 1790000270000,
+   "value": 73.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 120,
+   "t_true_ms": 1790000270000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 121,
+   "t_true_ms": 1790000270000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 122,
+   "t_true_ms": 1790000280000,
+   "value": 86.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 123,
+   "t_true_ms": 1790000280000,
+   "value": 73.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 124,
+   "t_true_ms": 1790000280000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 125,
+   "t_true_ms": 1790000280000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 126,
+   "t_true_ms": 1790000290000,
+   "value": 98.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 127,
+   "t_true_ms": 1790000290000,
+   "value": 73.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 128,
+   "t_true_ms": 1790000290000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 129,
+   "t_true_ms": 1790000290000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 130,
+   "t_true_ms": 1790000300000,
+   "value": 91.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 131,
+   "t_true_ms": 1790000300000,
+   "value": 73.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 132,
+   "t_true_ms": 1790000300000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 133,
+   "t_true_ms": 1790000300000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 134,
+   "t_true_ms": 1790000310000,
+   "value": 29.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 135,
+   "t_true_ms": 1790000310000,
+   "value": 74.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 136,
+   "t_true_ms": 1790000310000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 137,
+   "t_true_ms": 1790000310000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 138,
+   "t_true_ms": 1790000320000,
+   "value": 32.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 139,
+   "t_true_ms": 1790000320000,
+   "value": 75.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 140,
+   "t_true_ms": 1790000320000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 141,
+   "t_true_ms": 1790000320000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 142,
+   "t_true_ms": 1790000330000,
+   "value": 34.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 143,
+   "t_true_ms": 1790000330000,
+   "value": 76.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 144,
+   "t_true_ms": 1790000330000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 145,
+   "t_true_ms": 1790000330000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 146,
+   "t_true_ms": 1790000340000,
+   "value": 32.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 147,
+   "t_true_ms": 1790000340000,
+   "value": 78.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 148,
+   "t_true_ms": 1790000340000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 149,
+   "t_true_ms": 1790000340000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 150,
+   "t_true_ms": 1790000350000,
+   "value": 31.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 151,
+   "t_true_ms": 1790000350000,
+   "value": 79.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 152,
+   "t_true_ms": 1790000350000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 153,
+   "t_true_ms": 1790000350000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 154,
+   "t_true_ms": 1790000360000,
+   "value": 33.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 155,
+   "t_true_ms": 1790000360000,
+   "value": 81.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 156,
+   "t_true_ms": 1790000360000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 157,
+   "t_true_ms": 1790000360000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 158,
+   "t_true_ms": 1790000370000,
+   "value": 32.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 159,
+   "t_true_ms": 1790000370000,
+   "value": 82.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 160,
+   "t_true_ms": 1790000370000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 161,
+   "t_true_ms": 1790000370000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 163,
+   "t_true_ms": 1790000380000,
+   "value": 35.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 164,
+   "t_true_ms": 1790000380000,
+   "value": 84.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 165,
+   "t_true_ms": 1790000380000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 166,
+   "t_true_ms": 1790000380000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 167,
+   "t_true_ms": 1790000390000,
+   "value": 37.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 168,
+   "t_true_ms": 1790000390000,
+   "value": 85.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 169,
+   "t_true_ms": 1790000390000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 170,
+   "t_true_ms": 1790000390000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 171,
+   "t_true_ms": 1790000400000,
+   "value": 34.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 172,
+   "t_true_ms": 1790000400000,
+   "value": 87.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 173,
+   "t_true_ms": 1790000400000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 174,
+   "t_true_ms": 1790000400000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 175,
+   "t_true_ms": 1790000410000,
+   "value": 36.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 176,
+   "t_true_ms": 1790000410000,
+   "value": 88.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 177,
+   "t_true_ms": 1790000410000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 178,
+   "t_true_ms": 1790000410000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 179,
+   "t_true_ms": 1790000420000,
+   "value": 38.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 180,
+   "t_true_ms": 1790000420000,
+   "value": 90.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 181,
+   "t_true_ms": 1790000420000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 182,
+   "t_true_ms": 1790000420000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 183,
+   "t_true_ms": 1790000430000,
+   "value": 37.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 184,
+   "t_true_ms": 1790000430000,
+   "value": 91.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 185,
+   "t_true_ms": 1790000430000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 186,
+   "t_true_ms": 1790000430000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 187,
+   "t_true_ms": 1790000440000,
+   "value": 37.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 188,
+   "t_true_ms": 1790000440000,
+   "value": 93.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 189,
+   "t_true_ms": 1790000440000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 190,
+   "t_true_ms": 1790000440000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 191,
+   "t_true_ms": 1790000450000,
+   "value": 37.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 192,
+   "t_true_ms": 1790000450000,
+   "value": 94.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 193,
+   "t_true_ms": 1790000450000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 194,
+   "t_true_ms": 1790000450000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 195,
+   "t_true_ms": 1790000460000,
+   "value": 39.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 196,
+   "t_true_ms": 1790000460000,
+   "value": 96.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 197,
+   "t_true_ms": 1790000460000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 198,
+   "t_true_ms": 1790000460000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 199,
+   "t_true_ms": 1790000470000,
+   "value": 36.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 200,
+   "t_true_ms": 1790000470000,
+   "value": 96.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 201,
+   "t_true_ms": 1790000470000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 202,
+   "t_true_ms": 1790000470000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 203,
+   "t_true_ms": 1790000480000,
+   "value": 37.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 204,
+   "t_true_ms": 1790000480000,
+   "value": 96.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 205,
+   "t_true_ms": 1790000480000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 206,
+   "t_true_ms": 1790000480000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 207,
+   "t_true_ms": 1790000490000,
+   "value": 36.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 208,
+   "t_true_ms": 1790000490000,
+   "value": 96.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 209,
+   "t_true_ms": 1790000490000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 210,
+   "t_true_ms": 1790000490000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 211,
+   "t_true_ms": 1790000500000,
+   "value": 38.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 212,
+   "t_true_ms": 1790000500000,
+   "value": 97.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 213,
+   "t_true_ms": 1790000500000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 214,
+   "t_true_ms": 1790000500000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 215,
+   "t_true_ms": 1790000510000,
+   "value": 34.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 216,
+   "t_true_ms": 1790000510000,
+   "value": 97.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 217,
+   "t_true_ms": 1790000510000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 218,
+   "t_true_ms": 1790000510000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 219,
+   "t_true_ms": 1790000520000,
+   "value": 34.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 220,
+   "t_true_ms": 1790000520000,
+   "value": 97.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 221,
+   "t_true_ms": 1790000520000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 222,
+   "t_true_ms": 1790000520000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 223,
+   "t_true_ms": 1790000530000,
+   "value": 34.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 224,
+   "t_true_ms": 1790000530000,
+   "value": 97.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 225,
+   "t_true_ms": 1790000530000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 226,
+   "t_true_ms": 1790000530000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 227,
+   "t_true_ms": 1790000540000,
+   "value": 32.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 228,
+   "t_true_ms": 1790000540000,
+   "value": 98.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 229,
+   "t_true_ms": 1790000540000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 230,
+   "t_true_ms": 1790000540000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 231,
+   "t_true_ms": 1790000550000,
+   "value": 31.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 232,
+   "t_true_ms": 1790000550000,
+   "value": 98.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 233,
+   "t_true_ms": 1790000550000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 234,
+   "t_true_ms": 1790000550000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 235,
+   "t_true_ms": 1790000560000,
+   "value": 32.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 236,
+   "t_true_ms": 1790000560000,
+   "value": 98.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 237,
+   "t_true_ms": 1790000560000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 238,
+   "t_true_ms": 1790000560000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 239,
+   "t_true_ms": 1790000570000,
+   "value": 34.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 240,
+   "t_true_ms": 1790000570000,
+   "value": 98.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 241,
+   "t_true_ms": 1790000570000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 242,
+   "t_true_ms": 1790000570000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 243,
+   "t_true_ms": 1790000580000,
+   "value": 32.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 244,
+   "t_true_ms": 1790000580000,
+   "value": 99.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 245,
+   "t_true_ms": 1790000580000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 246,
+   "t_true_ms": 1790000580000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 247,
+   "t_true_ms": 1790000590000,
+   "value": 33.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 248,
+   "t_true_ms": 1790000590000,
+   "value": 99.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 249,
+   "t_true_ms": 1790000590000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 250,
+   "t_true_ms": 1790000590000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 251,
+   "t_true_ms": 1790000600000,
+   "value": 30.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 252,
+   "t_true_ms": 1790000600000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 253,
+   "t_true_ms": 1790000600000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 254,
+   "t_true_ms": 1790000600000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 255,
+   "t_true_ms": 1790000610000,
+   "value": 31.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 256,
+   "t_true_ms": 1790000610000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 257,
+   "t_true_ms": 1790000610000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 258,
+   "t_true_ms": 1790000610000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 260,
+   "t_true_ms": 1790000620000,
+   "value": 31.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 261,
+   "t_true_ms": 1790000620000,
+   "value": 100.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 262,
+   "t_true_ms": 1790000620000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 263,
+   "t_true_ms": 1790000620000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 264,
+   "t_true_ms": 1790000630000,
+   "value": 29.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 265,
+   "t_true_ms": 1790000630000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 266,
+   "t_true_ms": 1790000630000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 267,
+   "t_true_ms": 1790000630000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 268,
+   "t_true_ms": 1790000640000,
+   "value": 33.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 269,
+   "t_true_ms": 1790000640000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 270,
+   "t_true_ms": 1790000640000,
+   "value": 0.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 271,
+   "t_true_ms": 1790000650000,
+   "value": 32.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 272,
+   "t_true_ms": 1790000650000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 273,
+   "t_true_ms": 1790000650000,
+   "value": 0.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 274,
+   "t_true_ms": 1790000660000,
+   "value": 32.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 275,
+   "t_true_ms": 1790000660000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 276,
+   "t_true_ms": 1790000660000,
+   "value": 0.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 277,
+   "t_true_ms": 1790000670000,
+   "value": 29.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 278,
+   "t_true_ms": 1790000670000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 279,
+   "t_true_ms": 1790000670000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 280,
+   "t_true_ms": 1790000670000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 282,
+   "t_true_ms": 1790000680000,
+   "value": 31.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 283,
+   "t_true_ms": 1790000680000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 284,
+   "t_true_ms": 1790000680000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 285,
+   "t_true_ms": 1790000680000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 286,
+   "t_true_ms": 1790000690000,
+   "value": 33.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 287,
+   "t_true_ms": 1790000690000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 288,
+   "t_true_ms": 1790000690000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 289,
+   "t_true_ms": 1790000690000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 290,
+   "t_true_ms": 1790000700000,
+   "value": 31.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 291,
+   "t_true_ms": 1790000700000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 292,
+   "t_true_ms": 1790000700000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 293,
+   "t_true_ms": 1790000700000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 294,
+   "t_true_ms": 1790000710000,
+   "value": 34.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 295,
+   "t_true_ms": 1790000710000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 296,
+   "t_true_ms": 1790000710000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 297,
+   "t_true_ms": 1790000710000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 298,
+   "t_true_ms": 1790000720000,
+   "value": 34.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 299,
+   "t_true_ms": 1790000720000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 300,
+   "t_true_ms": 1790000720000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 301,
+   "t_true_ms": 1790000720000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 302,
+   "t_true_ms": 1790000730000,
+   "value": 33.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 303,
+   "t_true_ms": 1790000730000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 304,
+   "t_true_ms": 1790000730000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 305,
+   "t_true_ms": 1790000730000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 306,
+   "t_true_ms": 1790000740000,
+   "value": 36.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 307,
+   "t_true_ms": 1790000740000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 308,
+   "t_true_ms": 1790000740000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 309,
+   "t_true_ms": 1790000740000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 310,
+   "t_true_ms": 1790000750000,
+   "value": 35.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 311,
+   "t_true_ms": 1790000750000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 312,
+   "t_true_ms": 1790000750000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 313,
+   "t_true_ms": 1790000750000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 314,
+   "t_true_ms": 1790000760000,
+   "value": 37.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 315,
+   "t_true_ms": 1790000760000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 316,
+   "t_true_ms": 1790000760000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 317,
+   "t_true_ms": 1790000760000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 318,
+   "t_true_ms": 1790000770000,
+   "value": 36.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 319,
+   "t_true_ms": 1790000770000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 320,
+   "t_true_ms": 1790000770000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 321,
+   "t_true_ms": 1790000770000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 322,
+   "t_true_ms": 1790000780000,
+   "value": 35.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 323,
+   "t_true_ms": 1790000780000,
+   "value": 99.8
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 324,
+   "t_true_ms": 1790000780000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 325,
+   "t_true_ms": 1790000790000,
+   "value": 39.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 326,
+   "t_true_ms": 1790000790000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 327,
+   "t_true_ms": 1790000790000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 328,
+   "t_true_ms": 1790000790000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 329,
+   "t_true_ms": 1790000800000,
+   "value": 37.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 330,
+   "t_true_ms": 1790000800000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 331,
+   "t_true_ms": 1790000800000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 332,
+   "t_true_ms": 1790000800000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 333,
+   "t_true_ms": 1790000810000,
+   "value": 38.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 334,
+   "t_true_ms": 1790000810000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 335,
+   "t_true_ms": 1790000810000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 336,
+   "t_true_ms": 1790000810000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 337,
+   "t_true_ms": 1790000820000,
+   "value": 36.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 338,
+   "t_true_ms": 1790000820000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 339,
+   "t_true_ms": 1790000820000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 340,
+   "t_true_ms": 1790000820000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 342,
+   "t_true_ms": 1790000830000,
+   "value": 38.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 343,
+   "t_true_ms": 1790000830000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 344,
+   "t_true_ms": 1790000830000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 345,
+   "t_true_ms": 1790000830000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 346,
+   "t_true_ms": 1790000840000,
+   "value": 35.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 347,
+   "t_true_ms": 1790000840000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 348,
+   "t_true_ms": 1790000840000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 349,
+   "t_true_ms": 1790000840000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 350,
+   "t_true_ms": 1790000850000,
+   "value": 35.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 351,
+   "t_true_ms": 1790000850000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 352,
+   "t_true_ms": 1790000850000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 353,
+   "t_true_ms": 1790000850000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 354,
+   "t_true_ms": 1790000860000,
+   "value": 35.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 355,
+   "t_true_ms": 1790000860000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 356,
+   "t_true_ms": 1790000860000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 357,
+   "t_true_ms": 1790000860000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 358,
+   "t_true_ms": 1790000870000,
+   "value": 36.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 359,
+   "t_true_ms": 1790000870000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 360,
+   "t_true_ms": 1790000870000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 361,
+   "t_true_ms": 1790000870000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 362,
+   "t_true_ms": 1790000880000,
+   "value": 34.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 363,
+   "t_true_ms": 1790000880000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 364,
+   "t_true_ms": 1790000880000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 365,
+   "t_true_ms": 1790000880000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 366,
+   "t_true_ms": 1790000890000,
+   "value": 34.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 367,
+   "t_true_ms": 1790000890000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 368,
+   "t_true_ms": 1790000890000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 369,
+   "t_true_ms": 1790000890000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 370,
+   "t_true_ms": 1790000900000,
+   "value": 35.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 371,
+   "t_true_ms": 1790000900000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 372,
+   "t_true_ms": 1790000900000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 373,
+   "t_true_ms": 1790000900000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 374,
+   "t_true_ms": 1790000910000,
+   "value": 34.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 375,
+   "t_true_ms": 1790000910000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 376,
+   "t_true_ms": 1790000910000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 377,
+   "t_true_ms": 1790000910000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 378,
+   "t_true_ms": 1790000920000,
+   "value": 31.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 379,
+   "t_true_ms": 1790000920000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 380,
+   "t_true_ms": 1790000920000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 381,
+   "t_true_ms": 1790000920000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 382,
+   "t_true_ms": 1790000930000,
+   "value": 35.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 383,
+   "t_true_ms": 1790000930000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 384,
+   "t_true_ms": 1790000930000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 385,
+   "t_true_ms": 1790000930000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 386,
+   "t_true_ms": 1790000940000,
+   "value": 33.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 387,
+   "t_true_ms": 1790000940000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 388,
+   "t_true_ms": 1790000940000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 389,
+   "t_true_ms": 1790000940000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 390,
+   "t_true_ms": 1790000950000,
+   "value": 32.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 391,
+   "t_true_ms": 1790000950000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 392,
+   "t_true_ms": 1790000950000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 393,
+   "t_true_ms": 1790000950000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 394,
+   "t_true_ms": 1790000960000,
+   "value": 33.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 395,
+   "t_true_ms": 1790000960000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 396,
+   "t_true_ms": 1790000960000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 397,
+   "t_true_ms": 1790000960000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 398,
+   "t_true_ms": 1790000970000,
+   "value": 32.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 399,
+   "t_true_ms": 1790000970000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 400,
+   "t_true_ms": 1790000970000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 401,
+   "t_true_ms": 1790000970000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 402,
+   "t_true_ms": 1790000980000,
+   "value": 30.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 403,
+   "t_true_ms": 1790000980000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 404,
+   "t_true_ms": 1790000980000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 405,
+   "t_true_ms": 1790000980000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 406,
+   "t_true_ms": 1790000990000,
+   "value": 30.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 407,
+   "t_true_ms": 1790000990000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 408,
+   "t_true_ms": 1790000990000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 409,
+   "t_true_ms": 1790000990000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 410,
+   "t_true_ms": 1790001000000,
+   "value": 29.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 411,
+   "t_true_ms": 1790001000000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 412,
+   "t_true_ms": 1790001000000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 413,
+   "t_true_ms": 1790001000000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 414,
+   "t_true_ms": 1790001010000,
+   "value": 30.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 415,
+   "t_true_ms": 1790001010000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 416,
+   "t_true_ms": 1790001010000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 417,
+   "t_true_ms": 1790001010000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 418,
+   "t_true_ms": 1790001020000,
+   "value": 29.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 419,
+   "t_true_ms": 1790001020000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 420,
+   "t_true_ms": 1790001020000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 421,
+   "t_true_ms": 1790001020000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 422,
+   "t_true_ms": 1790001030000,
+   "value": 31.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 423,
+   "t_true_ms": 1790001030000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 424,
+   "t_true_ms": 1790001030000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 425,
+   "t_true_ms": 1790001030000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 426,
+   "t_true_ms": 1790001040000,
+   "value": 29.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 427,
+   "t_true_ms": 1790001040000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 428,
+   "t_true_ms": 1790001040000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 429,
+   "t_true_ms": 1790001040000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 430,
+   "t_true_ms": 1790001050000,
+   "value": 30.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 431,
+   "t_true_ms": 1790001050000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 432,
+   "t_true_ms": 1790001050000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 433,
+   "t_true_ms": 1790001050000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 434,
+   "t_true_ms": 1790001060000,
+   "value": 30.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 435,
+   "t_true_ms": 1790001060000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 436,
+   "t_true_ms": 1790001060000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 437,
+   "t_true_ms": 1790001060000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 438,
+   "t_true_ms": 1790001070000,
+   "value": 31.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 439,
+   "t_true_ms": 1790001070000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 440,
+   "t_true_ms": 1790001070000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 441,
+   "t_true_ms": 1790001070000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 443,
+   "t_true_ms": 1790001080000,
+   "value": 31.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 444,
+   "t_true_ms": 1790001080000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 445,
+   "t_true_ms": 1790001080000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 446,
+   "t_true_ms": 1790001080000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 447,
+   "t_true_ms": 1790001090000,
+   "value": 33.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 448,
+   "t_true_ms": 1790001090000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 449,
+   "t_true_ms": 1790001090000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 450,
+   "t_true_ms": 1790001090000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 451,
+   "t_true_ms": 1790001100000,
+   "value": 32.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 452,
+   "t_true_ms": 1790001100000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 453,
+   "t_true_ms": 1790001100000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 454,
+   "t_true_ms": 1790001100000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 455,
+   "t_true_ms": 1790001110000,
+   "value": 33.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 456,
+   "t_true_ms": 1790001110000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 457,
+   "t_true_ms": 1790001110000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 458,
+   "t_true_ms": 1790001110000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 459,
+   "t_true_ms": 1790001120000,
+   "value": 36.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 460,
+   "t_true_ms": 1790001120000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 461,
+   "t_true_ms": 1790001120000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 462,
+   "t_true_ms": 1790001120000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 463,
+   "t_true_ms": 1790001130000,
+   "value": 91.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 464,
+   "t_true_ms": 1790001130000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 465,
+   "t_true_ms": 1790001130000,
+   "value": 3.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 466,
+   "t_true_ms": 1790001130000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 467,
+   "t_true_ms": 1790001140000,
+   "value": 99.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 468,
+   "t_true_ms": 1790001140000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 469,
+   "t_true_ms": 1790001140000,
+   "value": 7.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 470,
+   "t_true_ms": 1790001140000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 471,
+   "t_true_ms": 1790001150000,
+   "value": 94.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 472,
+   "t_true_ms": 1790001150000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 473,
+   "t_true_ms": 1790001150000,
+   "value": 2.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 474,
+   "t_true_ms": 1790001150000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 475,
+   "t_true_ms": 1790001160000,
+   "value": 35.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 476,
+   "t_true_ms": 1790001160000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 477,
+   "t_true_ms": 1790001160000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 478,
+   "t_true_ms": 1790001160000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 479,
+   "t_true_ms": 1790001170000,
+   "value": 38.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 480,
+   "t_true_ms": 1790001170000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 481,
+   "t_true_ms": 1790001170000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 482,
+   "t_true_ms": 1790001170000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 483,
+   "t_true_ms": 1790001180000,
+   "value": 39.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 484,
+   "t_true_ms": 1790001180000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 485,
+   "t_true_ms": 1790001180000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 486,
+   "t_true_ms": 1790001180000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 487,
+   "t_true_ms": 1790001190000,
+   "value": 36.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 488,
+   "t_true_ms": 1790001190000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 489,
+   "t_true_ms": 1790001190000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 490,
+   "t_true_ms": 1790001190000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 491,
+   "t_true_ms": 1790001200000,
+   "value": 35.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 492,
+   "t_true_ms": 1790001200000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 493,
+   "t_true_ms": 1790001200000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 494,
+   "t_true_ms": 1790001200000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 495,
+   "t_true_ms": 1790001210000,
+   "value": 35.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 496,
+   "t_true_ms": 1790001210000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 497,
+   "t_true_ms": 1790001210000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 498,
+   "t_true_ms": 1790001210000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 499,
+   "t_true_ms": 1790001220000,
+   "value": 35.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 500,
+   "t_true_ms": 1790001220000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 501,
+   "t_true_ms": 1790001220000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 502,
+   "t_true_ms": 1790001220000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 503,
+   "t_true_ms": 1790001230000,
+   "value": 35.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 504,
+   "t_true_ms": 1790001230000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 505,
+   "t_true_ms": 1790001230000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 506,
+   "t_true_ms": 1790001230000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 507,
+   "t_true_ms": 1790001240000,
+   "value": 34.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 508,
+   "t_true_ms": 1790001240000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 509,
+   "t_true_ms": 1790001240000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 510,
+   "t_true_ms": 1790001240000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 511,
+   "t_true_ms": 1790001250000,
+   "value": 35.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 512,
+   "t_true_ms": 1790001250000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 513,
+   "t_true_ms": 1790001250000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 514,
+   "t_true_ms": 1790001250000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 515,
+   "t_true_ms": 1790001260000,
+   "value": 33.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 516,
+   "t_true_ms": 1790001260000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 517,
+   "t_true_ms": 1790001260000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 518,
+   "t_true_ms": 1790001260000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 519,
+   "t_true_ms": 1790001270000,
+   "value": 34.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 520,
+   "t_true_ms": 1790001270000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 521,
+   "t_true_ms": 1790001270000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 522,
+   "t_true_ms": 1790001270000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 523,
+   "t_true_ms": 1790001280000,
+   "value": 35.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 524,
+   "t_true_ms": 1790001280000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 525,
+   "t_true_ms": 1790001280000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 526,
+   "t_true_ms": 1790001280000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 527,
+   "t_true_ms": 1790001290000,
+   "value": 34.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 528,
+   "t_true_ms": 1790001290000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 529,
+   "t_true_ms": 1790001290000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 530,
+   "t_true_ms": 1790001290000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 531,
+   "t_true_ms": 1790001300000,
+   "value": 34.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 532,
+   "t_true_ms": 1790001300000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 533,
+   "t_true_ms": 1790001300000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 534,
+   "t_true_ms": 1790001300000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 535,
+   "t_true_ms": 1790001310000,
+   "value": 34.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 536,
+   "t_true_ms": 1790001310000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 537,
+   "t_true_ms": 1790001310000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 538,
+   "t_true_ms": 1790001310000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 539,
+   "t_true_ms": 1790001320000,
+   "value": 33.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 540,
+   "t_true_ms": 1790001320000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 541,
+   "t_true_ms": 1790001320000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 542,
+   "t_true_ms": 1790001320000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 543,
+   "t_true_ms": 1790001330000,
+   "value": 32.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 544,
+   "t_true_ms": 1790001330000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 545,
+   "t_true_ms": 1790001330000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 546,
+   "t_true_ms": 1790001330000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 547,
+   "t_true_ms": 1790001340000,
+   "value": 30.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 548,
+   "t_true_ms": 1790001340000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 549,
+   "t_true_ms": 1790001340000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 550,
+   "t_true_ms": 1790001340000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 551,
+   "t_true_ms": 1790001350000,
+   "value": 29.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 552,
+   "t_true_ms": 1790001350000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 553,
+   "t_true_ms": 1790001350000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 554,
+   "t_true_ms": 1790001350000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 555,
+   "t_true_ms": 1790001360000,
+   "value": 32.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 556,
+   "t_true_ms": 1790001360000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 557,
+   "t_true_ms": 1790001360000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 558,
+   "t_true_ms": 1790001360000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 559,
+   "t_true_ms": 1790001370000,
+   "value": 30.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 560,
+   "t_true_ms": 1790001370000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 561,
+   "t_true_ms": 1790001370000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 562,
+   "t_true_ms": 1790001370000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 563,
+   "t_true_ms": 1790001380000,
+   "value": 29.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 564,
+   "t_true_ms": 1790001380000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 565,
+   "t_true_ms": 1790001380000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 566,
+   "t_true_ms": 1790001380000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 567,
+   "t_true_ms": 1790001390000,
+   "value": 31.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 568,
+   "t_true_ms": 1790001390000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 569,
+   "t_true_ms": 1790001390000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 570,
+   "t_true_ms": 1790001390000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 571,
+   "t_true_ms": 1790001400000,
+   "value": 28.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 572,
+   "t_true_ms": 1790001400000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 573,
+   "t_true_ms": 1790001400000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 574,
+   "t_true_ms": 1790001400000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 575,
+   "t_true_ms": 1790001410000,
+   "value": 29.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 576,
+   "t_true_ms": 1790001410000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 577,
+   "t_true_ms": 1790001410000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 578,
+   "t_true_ms": 1790001410000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 579,
+   "t_true_ms": 1790001420000,
+   "value": 32.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 580,
+   "t_true_ms": 1790001420000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 581,
+   "t_true_ms": 1790001420000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 582,
+   "t_true_ms": 1790001420000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 583,
+   "t_true_ms": 1790001430000,
+   "value": 31.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 584,
+   "t_true_ms": 1790001430000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 585,
+   "t_true_ms": 1790001430000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 586,
+   "t_true_ms": 1790001430000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 587,
+   "t_true_ms": 1790001440000,
+   "value": 31.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 588,
+   "t_true_ms": 1790001440000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 589,
+   "t_true_ms": 1790001440000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 590,
+   "t_true_ms": 1790001440000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 591,
+   "t_true_ms": 1790001450000,
+   "value": 30.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 592,
+   "t_true_ms": 1790001450000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 593,
+   "t_true_ms": 1790001450000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 594,
+   "t_true_ms": 1790001450000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 595,
+   "t_true_ms": 1790001460000,
+   "value": 33.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 596,
+   "t_true_ms": 1790001460000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 597,
+   "t_true_ms": 1790001460000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 598,
+   "t_true_ms": 1790001460000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 599,
+   "t_true_ms": 1790001470000,
+   "value": 31.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 600,
+   "t_true_ms": 1790001470000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 601,
+   "t_true_ms": 1790001470000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 602,
+   "t_true_ms": 1790001470000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 604,
+   "t_true_ms": 1790001480000,
+   "value": 33.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 605,
+   "t_true_ms": 1790001480000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 606,
+   "t_true_ms": 1790001480000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 607,
+   "t_true_ms": 1790001480000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 608,
+   "t_true_ms": 1790001490000,
+   "value": 32.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 609,
+   "t_true_ms": 1790001490000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 610,
+   "t_true_ms": 1790001490000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 611,
+   "t_true_ms": 1790001490000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 612,
+   "t_true_ms": 1790001500000,
+   "value": 36.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 613,
+   "t_true_ms": 1790001500000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 614,
+   "t_true_ms": 1790001500000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 615,
+   "t_true_ms": 1790001500000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 616,
+   "t_true_ms": 1790001510000,
+   "value": 33.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 617,
+   "t_true_ms": 1790001510000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 618,
+   "t_true_ms": 1790001510000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 619,
+   "t_true_ms": 1790001510000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 620,
+   "t_true_ms": 1790001520000,
+   "value": 33.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 621,
+   "t_true_ms": 1790001520000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 622,
+   "t_true_ms": 1790001520000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 623,
+   "t_true_ms": 1790001520000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 624,
+   "t_true_ms": 1790001530000,
+   "value": 37.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 625,
+   "t_true_ms": 1790001530000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 626,
+   "t_true_ms": 1790001530000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 627,
+   "t_true_ms": 1790001530000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 628,
+   "t_true_ms": 1790001540000,
+   "value": 34.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 629,
+   "t_true_ms": 1790001540000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 630,
+   "t_true_ms": 1790001540000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 631,
+   "t_true_ms": 1790001540000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 632,
+   "t_true_ms": 1790001550000,
+   "value": 38.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 633,
+   "t_true_ms": 1790001550000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 634,
+   "t_true_ms": 1790001550000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 635,
+   "t_true_ms": 1790001550000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 636,
+   "t_true_ms": 1790001560000,
+   "value": 37.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 637,
+   "t_true_ms": 1790001560000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 638,
+   "t_true_ms": 1790001560000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 639,
+   "t_true_ms": 1790001560000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 640,
+   "t_true_ms": 1790001570000,
+   "value": 36.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 641,
+   "t_true_ms": 1790001570000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 642,
+   "t_true_ms": 1790001570000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 643,
+   "t_true_ms": 1790001570000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 644,
+   "t_true_ms": 1790001580000,
+   "value": 35.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 645,
+   "t_true_ms": 1790001580000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 646,
+   "t_true_ms": 1790001580000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 647,
+   "t_true_ms": 1790001580000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 648,
+   "t_true_ms": 1790001590000,
+   "value": 37.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 649,
+   "t_true_ms": 1790001590000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 650,
+   "t_true_ms": 1790001590000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 651,
+   "t_true_ms": 1790001590000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 652,
+   "t_true_ms": 1790001600000,
+   "value": 38.1
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 653,
+   "t_true_ms": 1790001600000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 654,
+   "t_true_ms": 1790001600000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 655,
+   "t_true_ms": 1790001600000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 656,
+   "t_true_ms": 1790001610000,
+   "value": 35.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 657,
+   "t_true_ms": 1790001610000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 658,
+   "t_true_ms": 1790001610000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 659,
+   "t_true_ms": 1790001610000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 660,
+   "t_true_ms": 1790001620000,
+   "value": 37.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 661,
+   "t_true_ms": 1790001620000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 662,
+   "t_true_ms": 1790001620000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 663,
+   "t_true_ms": 1790001620000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 664,
+   "t_true_ms": 1790001630000,
+   "value": 38.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 665,
+   "t_true_ms": 1790001630000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 666,
+   "t_true_ms": 1790001630000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 667,
+   "t_true_ms": 1790001630000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 668,
+   "t_true_ms": 1790001640000,
+   "value": 33.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 669,
+   "t_true_ms": 1790001640000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 670,
+   "t_true_ms": 1790001640000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 671,
+   "t_true_ms": 1790001640000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 672,
+   "t_true_ms": 1790001650000,
+   "value": 36.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 673,
+   "t_true_ms": 1790001650000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 674,
+   "t_true_ms": 1790001650000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 675,
+   "t_true_ms": 1790001650000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 676,
+   "t_true_ms": 1790001660000,
+   "value": 36.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 677,
+   "t_true_ms": 1790001660000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 678,
+   "t_true_ms": 1790001660000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 679,
+   "t_true_ms": 1790001660000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 680,
+   "t_true_ms": 1790001670000,
+   "value": 35.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 681,
+   "t_true_ms": 1790001670000,
+   "value": 99.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 682,
+   "t_true_ms": 1790001670000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 683,
+   "t_true_ms": 1790001670000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 684,
+   "t_true_ms": 1790001680000,
+   "value": 31.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 685,
+   "t_true_ms": 1790001680000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 686,
+   "t_true_ms": 1790001680000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 687,
+   "t_true_ms": 1790001680000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 688,
+   "t_true_ms": 1790001690000,
+   "value": 31.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 689,
+   "t_true_ms": 1790001690000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 690,
+   "t_true_ms": 1790001690000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 691,
+   "t_true_ms": 1790001690000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 692,
+   "t_true_ms": 1790001700000,
+   "value": 30.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 693,
+   "t_true_ms": 1790001700000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 694,
+   "t_true_ms": 1790001700000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 695,
+   "t_true_ms": 1790001700000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 696,
+   "t_true_ms": 1790001710000,
+   "value": 32.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 697,
+   "t_true_ms": 1790001710000,
+   "value": 99.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 698,
+   "t_true_ms": 1790001710000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 699,
+   "t_true_ms": 1790001710000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 700,
+   "t_true_ms": 1790001720000,
+   "value": 32.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 701,
+   "t_true_ms": 1790001720000,
+   "value": 99.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 702,
+   "t_true_ms": 1790001720000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 703,
+   "t_true_ms": 1790001720000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 704,
+   "t_true_ms": 1790001730000,
+   "value": 29.3
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 705,
+   "t_true_ms": 1790001730000,
+   "value": 99.5
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 706,
+   "t_true_ms": 1790001730000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 707,
+   "t_true_ms": 1790001730000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 708,
+   "t_true_ms": 1790001740000,
+   "value": 30.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 709,
+   "t_true_ms": 1790001740000,
+   "value": 99.6
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 710,
+   "t_true_ms": 1790001740000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 711,
+   "t_true_ms": 1790001740000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 712,
+   "t_true_ms": 1790001750000,
+   "value": 29.7
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 713,
+   "t_true_ms": 1790001750000,
+   "value": 99.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 714,
+   "t_true_ms": 1790001750000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 715,
+   "t_true_ms": 1790001750000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 716,
+   "t_true_ms": 1790001760000,
+   "value": 32.4
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 717,
+   "t_true_ms": 1790001760000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 718,
+   "t_true_ms": 1790001760000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 719,
+   "t_true_ms": 1790001760000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 720,
+   "t_true_ms": 1790001770000,
+   "value": 31.8
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 721,
+   "t_true_ms": 1790001770000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 722,
+   "t_true_ms": 1790001770000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 723,
+   "t_true_ms": 1790001770000,
+   "value": 1.0
+  },
+  {
+   "kind": "gauge",
+   "metric": "cpu.usage_pct",
+   "seq": 724,
+   "t_true_ms": 1790001780000,
+   "value": 32.2
+  },
+  {
+   "kind": "gauge",
+   "metric": "disk.used_pct",
+   "seq": 725,
+   "t_true_ms": 1790001780000,
+   "value": 99.9
+  },
+  {
+   "kind": "gauge",
+   "metric": "net.tx_errors",
+   "seq": 726,
+   "t_true_ms": 1790001780000,
+   "value": 0.0
+  },
+  {
+   "kind": "heartbeat",
+   "metric": "node.heartbeat",
+   "seq": 727,
+   "t_true_ms": 1790001780000,
+   "value": 1.0
+  }
+ ],
+ "scenario_id": "drift-outage-diskfull-v1"
+}

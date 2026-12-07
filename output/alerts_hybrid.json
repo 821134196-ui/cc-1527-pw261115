@@ -1,0 +1,300 @@
+[
+ {
+  "alert_id": "A001",
+  "cause": "source_anomaly",
+  "drop_refs": [],
+  "end_ms": 1790000310000,
+  "evidence_intervals": [
+   [
+    1790000280000,
+    1790000310000
+   ]
+  ],
+  "evidence_seqs": [
+   122,
+   126,
+   130
+  ],
+  "message": "CPU short spike at/above 85% for >=2 native samples [pointwise 3 samples, peak=98]",
+  "metric": "cpu.usage_pct",
+  "resolution": "point",
+  "resolutions": [
+   "point"
+  ],
+  "rule_id": "cpu_spike",
+  "severity": "critical",
+  "start_ms": 1790000280000,
+  "value": 98.0
+ },
+ {
+  "alert_id": "A002",
+  "cause": "source_anomaly",
+  "drop_refs": [],
+  "end_ms": 1790000750000,
+  "evidence_intervals": [
+   [
+    1790000460000,
+    1790000750000
+   ]
+  ],
+  "evidence_seqs": [
+   196,
+   200,
+   204,
+   208,
+   212,
+   216,
+   220,
+   224,
+   228,
+   232,
+   236,
+   240,
+   244,
+   248,
+   252,
+   256,
+   261,
+   265,
+   269,
+   272,
+   275,
+   278,
+   283,
+   287,
+   291,
+   295,
+   299,
+   303,
+   307
+  ],
+  "message": "rootfs usage at/above 95% for >=2 samples [pointwise 29 samples, peak=100]",
+  "metric": "disk.used_pct",
+  "resolution": "point",
+  "resolutions": [
+   "point"
+  ],
+  "rule_id": "disk_critical",
+  "severity": "critical",
+  "start_ms": 1790000460000,
+  "value": 100.0
+ },
+ {
+  "alert_id": "A003",
+  "cause": "source_gap",
+  "drop_refs": [],
+  "end_ms": 1790000670000,
+  "evidence_intervals": [
+   [
+    1790000640000,
+    1790000670000
+   ]
+  ],
+  "evidence_seqs": [],
+  "message": "3 expected heartbeat slot(s) absent at native 10s cadence; no zero-filling applied",
+  "metric": "node.heartbeat",
+  "resolution": "coverage",
+  "resolutions": [
+   "coverage"
+  ],
+  "rule_id": "heartbeat_missing",
+  "severity": "critical",
+  "start_ms": 1790000640000,
+  "value": null
+ },
+ {
+  "alert_id": "A004",
+  "cause": "source_anomaly",
+  "drop_refs": [],
+  "end_ms": 1790001840000,
+  "evidence_intervals": [
+   [
+    1790001050000,
+    1790001220000
+   ],
+   [
+    1790001180000,
+    1790001240000
+   ],
+   [
+    1790001240000,
+    1790001300000
+   ],
+   [
+    1790001300000,
+    1790001360000
+   ],
+   [
+    1790001360000,
+    1790001420000
+   ],
+   [
+    1790001420000,
+    1790001480000
+   ],
+   [
+    1790001480000,
+    1790001540000
+   ],
+   [
+    1790001540000,
+    1790001600000
+   ],
+   [
+    1790001600000,
+    1790001660000
+   ],
+   [
+    1790001660000,
+    1790001720000
+   ],
+   [
+    1790001720000,
+    1790001780000
+   ],
+   [
+    1790001780000,
+    1790001840000
+   ]
+  ],
+  "evidence_seqs": [
+   431,
+   435,
+   439,
+   444,
+   448,
+   452,
+   456,
+   460,
+   464,
+   468,
+   472,
+   476,
+   480,
+   484,
+   488,
+   492,
+   496,
+   500,
+   504,
+   508,
+   512,
+   516,
+   520,
+   524,
+   528,
+   532,
+   536,
+   540,
+   544,
+   548,
+   552,
+   556,
+   560,
+   564,
+   568,
+   572,
+   576,
+   580,
+   584,
+   588,
+   592,
+   596,
+   600,
+   605,
+   609,
+   613,
+   617,
+   621,
+   625,
+   629,
+   633,
+   637,
+   641,
+   645,
+   649,
+   653,
+   657,
+   661,
+   665,
+   669,
+   673,
+   677,
+   681,
+   685,
+   689,
+   693,
+   697,
+   701,
+   705,
+   709,
+   713,
+   717,
+   721,
+   725
+  ],
+  "message": "rootfs usage at/above 95% for >=2 samples [pointwise 17 samples, peak=99.9] [merged point+bucket evidence]",
+  "metric": "disk.used_pct",
+  "resolution": "point",
+  "resolutions": [
+   "bucket_avg",
+   "point"
+  ],
+  "rule_id": "disk_critical",
+  "severity": "critical",
+  "start_ms": 1790001050000,
+  "value": 99.9
+ },
+ {
+  "alert_id": "A005",
+  "cause": "source_anomaly",
+  "drop_refs": [],
+  "end_ms": 1790001160000,
+  "evidence_intervals": [
+   [
+    1790001130000,
+    1790001160000
+   ]
+  ],
+  "evidence_seqs": [
+   463,
+   467,
+   471
+  ],
+  "message": "CPU short spike at/above 85% for >=2 native samples [pointwise 3 samples, peak=99]",
+  "metric": "cpu.usage_pct",
+  "resolution": "point",
+  "resolutions": [
+   "point"
+  ],
+  "rule_id": "cpu_spike",
+  "severity": "critical",
+  "start_ms": 1790001130000,
+  "value": 99.0
+ },
+ {
+  "alert_id": "A006",
+  "cause": "source_anomaly",
+  "drop_refs": [],
+  "end_ms": 1790001150000,
+  "evidence_intervals": [
+   [
+    1790001140000,
+    1790001150000
+   ]
+  ],
+  "evidence_seqs": [
+   469
+  ],
+  "message": "network transmit error burst (>=5 in one interval) [pointwise 1 samples, peak=7]",
+  "metric": "net.tx_errors",
+  "resolution": "point",
+  "resolutions": [
+   "point"
+  ],
+  "rule_id": "tx_errors_burst",
+  "severity": "warning",
+  "start_ms": 1790001140000,
+  "value": 7.0
+ }
+]

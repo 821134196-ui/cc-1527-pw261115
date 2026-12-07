@@ -1,0 +1,7 @@
+{
+ "errors_over_50ms": [],
+ "max_correction_error_ms": 0,
+ "samples_checked": 720,
+ "samples_misbucketed_after_correction": 0,
+ "samples_misbucketed_without_correction": 192
+}

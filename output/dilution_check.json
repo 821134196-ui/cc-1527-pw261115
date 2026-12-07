@@ -1,0 +1,26 @@
+{
+ "post_spike": {
+  "alert_threshold": 85.0,
+  "avg_crosses_threshold": false,
+  "bucket_avg": 65.72,
+  "bucket_interval_ms": [
+   1790001120000,
+   1790001180000
+  ],
+  "bucket_max": 99.0,
+  "sample_count": 6,
+  "spike_peak": 99.0
+ },
+ "pre_spike": {
+  "alert_threshold": 85.0,
+  "avg_crosses_threshold": false,
+  "bucket_avg": 61.85,
+  "bucket_interval_ms": [
+   1790000280000,
+   1790000340000
+  ],
+  "bucket_max": 98.0,
+  "sample_count": 6,
+  "spike_peak": 98.0
+ }
+}

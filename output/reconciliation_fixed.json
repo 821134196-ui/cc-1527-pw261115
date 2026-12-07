@@ -1,0 +1,4827 @@
+{
+ "compaction_entries": [
+  {
+   "drop_id": "DROP-0001",
+   "range": [
+    1789999980000,
+    1790000620000
+   ],
+   "records": 256
+  },
+  {
+   "drop_id": "DROP-0002",
+   "range": [
+    1790000620000,
+    1790001080000
+   ],
+   "records": 180
+  },
+  {
+   "drop_id": "DROP-0034",
+   "range": [
+    1790001080000,
+    1790001790000
+   ],
+   "records": 284
+  }
+ ],
+ "counts": {
+  "explicitly_dropped": 470,
+  "in_aggregate_bucket": 250,
+  "pinned_raw": 0,
+  "unaccounted": 0
+ },
+ "dropped_seq_rows": [
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 2,
+   "t_ms": 1789999980000,
+   "value": 33.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 3,
+   "t_ms": 1789999980000,
+   "value": 70.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 4,
+   "t_ms": 1789999980000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 5,
+   "t_ms": 1789999980000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 6,
+   "t_ms": 1789999990000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 7,
+   "t_ms": 1789999990000,
+   "value": 70.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 8,
+   "t_ms": 1789999990000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 9,
+   "t_ms": 1789999990000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 10,
+   "t_ms": 1790000000000,
+   "value": 34.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 11,
+   "t_ms": 1790000000000,
+   "value": 70.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 12,
+   "t_ms": 1790000000000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 13,
+   "t_ms": 1790000000000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 14,
+   "t_ms": 1790000010000,
+   "value": 37.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 15,
+   "t_ms": 1790000010000,
+   "value": 70.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 16,
+   "t_ms": 1790000010000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 17,
+   "t_ms": 1790000010000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 18,
+   "t_ms": 1790000020000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 19,
+   "t_ms": 1790000020000,
+   "value": 70.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 20,
+   "t_ms": 1790000020000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 21,
+   "t_ms": 1790000020000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 22,
+   "t_ms": 1790000030000,
+   "value": 38.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 23,
+   "t_ms": 1790000030000,
+   "value": 70.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 24,
+   "t_ms": 1790000030000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 25,
+   "t_ms": 1790000030000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 26,
+   "t_ms": 1790000040000,
+   "value": 38.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 27,
+   "t_ms": 1790000040000,
+   "value": 70.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 28,
+   "t_ms": 1790000040000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 29,
+   "t_ms": 1790000040000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 30,
+   "t_ms": 1790000050000,
+   "value": 36.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 31,
+   "t_ms": 1790000050000,
+   "value": 70.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 32,
+   "t_ms": 1790000050000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 33,
+   "t_ms": 1790000050000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 34,
+   "t_ms": 1790000060000,
+   "value": 39.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 35,
+   "t_ms": 1790000060000,
+   "value": 71.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 36,
+   "t_ms": 1790000060000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 37,
+   "t_ms": 1790000060000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 38,
+   "t_ms": 1790000070000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 39,
+   "t_ms": 1790000070000,
+   "value": 71.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 40,
+   "t_ms": 1790000070000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 41,
+   "t_ms": 1790000070000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 42,
+   "t_ms": 1790000080000,
+   "value": 37.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 43,
+   "t_ms": 1790000080000,
+   "value": 71.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 44,
+   "t_ms": 1790000080000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 45,
+   "t_ms": 1790000080000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 46,
+   "t_ms": 1790000090000,
+   "value": 38.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 47,
+   "t_ms": 1790000090000,
+   "value": 71.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 48,
+   "t_ms": 1790000090000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 49,
+   "t_ms": 1790000090000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 50,
+   "t_ms": 1790000100000,
+   "value": 36.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 51,
+   "t_ms": 1790000100000,
+   "value": 71.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 52,
+   "t_ms": 1790000100000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 53,
+   "t_ms": 1790000100000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 54,
+   "t_ms": 1790000110000,
+   "value": 37.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 55,
+   "t_ms": 1790000110000,
+   "value": 71.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 56,
+   "t_ms": 1790000110000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 57,
+   "t_ms": 1790000110000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 58,
+   "t_ms": 1790000120000,
+   "value": 35.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 59,
+   "t_ms": 1790000120000,
+   "value": 71.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 60,
+   "t_ms": 1790000120000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 61,
+   "t_ms": 1790000120000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 62,
+   "t_ms": 1790000130000,
+   "value": 33.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 63,
+   "t_ms": 1790000130000,
+   "value": 71.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 64,
+   "t_ms": 1790000130000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 65,
+   "t_ms": 1790000130000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 66,
+   "t_ms": 1790000140000,
+   "value": 36.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 67,
+   "t_ms": 1790000140000,
+   "value": 71.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 68,
+   "t_ms": 1790000140000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 69,
+   "t_ms": 1790000140000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 70,
+   "t_ms": 1790000150000,
+   "value": 33.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 71,
+   "t_ms": 1790000150000,
+   "value": 72.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 72,
+   "t_ms": 1790000150000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 73,
+   "t_ms": 1790000150000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 74,
+   "t_ms": 1790000160000,
+   "value": 34.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 75,
+   "t_ms": 1790000160000,
+   "value": 72.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 76,
+   "t_ms": 1790000160000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 77,
+   "t_ms": 1790000160000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 78,
+   "t_ms": 1790000170000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 79,
+   "t_ms": 1790000170000,
+   "value": 72.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 80,
+   "t_ms": 1790000170000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 81,
+   "t_ms": 1790000170000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 82,
+   "t_ms": 1790000180000,
+   "value": 31.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 83,
+   "t_ms": 1790000180000,
+   "value": 72.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 84,
+   "t_ms": 1790000180000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 85,
+   "t_ms": 1790000180000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 86,
+   "t_ms": 1790000190000,
+   "value": 33.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 87,
+   "t_ms": 1790000190000,
+   "value": 72.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 88,
+   "t_ms": 1790000190000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 89,
+   "t_ms": 1790000190000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 90,
+   "t_ms": 1790000200000,
+   "value": 33.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 91,
+   "t_ms": 1790000200000,
+   "value": 72.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 92,
+   "t_ms": 1790000200000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 93,
+   "t_ms": 1790000200000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 94,
+   "t_ms": 1790000210000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 95,
+   "t_ms": 1790000210000,
+   "value": 72.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 96,
+   "t_ms": 1790000210000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 97,
+   "t_ms": 1790000210000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 98,
+   "t_ms": 1790000220000,
+   "value": 31.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 99,
+   "t_ms": 1790000220000,
+   "value": 72.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 100,
+   "t_ms": 1790000220000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 101,
+   "t_ms": 1790000220000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 102,
+   "t_ms": 1790000230000,
+   "value": 33.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 103,
+   "t_ms": 1790000230000,
+   "value": 73.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 104,
+   "t_ms": 1790000230000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 105,
+   "t_ms": 1790000230000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 106,
+   "t_ms": 1790000240000,
+   "value": 29.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 107,
+   "t_ms": 1790000240000,
+   "value": 73.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 108,
+   "t_ms": 1790000240000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 109,
+   "t_ms": 1790000240000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 110,
+   "t_ms": 1790000250000,
+   "value": 29.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 111,
+   "t_ms": 1790000250000,
+   "value": 73.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 112,
+   "t_ms": 1790000250000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 113,
+   "t_ms": 1790000250000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 114,
+   "t_ms": 1790000260000,
+   "value": 31.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 115,
+   "t_ms": 1790000260000,
+   "value": 73.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 116,
+   "t_ms": 1790000260000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 117,
+   "t_ms": 1790000260000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 118,
+   "t_ms": 1790000270000,
+   "value": 30.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 119,
+   "t_ms": 1790000270000,
+   "value": 73.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 120,
+   "t_ms": 1790000270000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 121,
+   "t_ms": 1790000270000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 122,
+   "t_ms": 1790000280000,
+   "value": 86.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 123,
+   "t_ms": 1790000280000,
+   "value": 73.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 124,
+   "t_ms": 1790000280000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 125,
+   "t_ms": 1790000280000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 126,
+   "t_ms": 1790000290000,
+   "value": 98.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 127,
+   "t_ms": 1790000290000,
+   "value": 73.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 128,
+   "t_ms": 1790000290000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 129,
+   "t_ms": 1790000290000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 130,
+   "t_ms": 1790000300000,
+   "value": 91.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 131,
+   "t_ms": 1790000300000,
+   "value": 73.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 132,
+   "t_ms": 1790000300000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 133,
+   "t_ms": 1790000300000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 134,
+   "t_ms": 1790000310000,
+   "value": 29.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 135,
+   "t_ms": 1790000310000,
+   "value": 74.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 136,
+   "t_ms": 1790000310000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 137,
+   "t_ms": 1790000310000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 138,
+   "t_ms": 1790000320000,
+   "value": 32.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 139,
+   "t_ms": 1790000320000,
+   "value": 75.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 140,
+   "t_ms": 1790000320000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 141,
+   "t_ms": 1790000320000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 142,
+   "t_ms": 1790000330000,
+   "value": 34.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 143,
+   "t_ms": 1790000330000,
+   "value": 76.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 144,
+   "t_ms": 1790000330000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 145,
+   "t_ms": 1790000330000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 146,
+   "t_ms": 1790000340000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 147,
+   "t_ms": 1790000340000,
+   "value": 78.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 148,
+   "t_ms": 1790000340000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 149,
+   "t_ms": 1790000340000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 150,
+   "t_ms": 1790000350000,
+   "value": 31.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 151,
+   "t_ms": 1790000350000,
+   "value": 79.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 152,
+   "t_ms": 1790000350000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 153,
+   "t_ms": 1790000350000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 154,
+   "t_ms": 1790000360000,
+   "value": 33.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 155,
+   "t_ms": 1790000360000,
+   "value": 81.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 156,
+   "t_ms": 1790000360000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 157,
+   "t_ms": 1790000360000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 158,
+   "t_ms": 1790000370000,
+   "value": 32.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 159,
+   "t_ms": 1790000370000,
+   "value": 82.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 160,
+   "t_ms": 1790000370000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 161,
+   "t_ms": 1790000370000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 163,
+   "t_ms": 1790000380000,
+   "value": 35.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 164,
+   "t_ms": 1790000380000,
+   "value": 84.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 165,
+   "t_ms": 1790000380000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 166,
+   "t_ms": 1790000380000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 167,
+   "t_ms": 1790000390000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 168,
+   "t_ms": 1790000390000,
+   "value": 85.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 169,
+   "t_ms": 1790000390000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 170,
+   "t_ms": 1790000390000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 171,
+   "t_ms": 1790000400000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 172,
+   "t_ms": 1790000400000,
+   "value": 87.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 173,
+   "t_ms": 1790000400000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 174,
+   "t_ms": 1790000400000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 175,
+   "t_ms": 1790000410000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 176,
+   "t_ms": 1790000410000,
+   "value": 88.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 177,
+   "t_ms": 1790000410000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 178,
+   "t_ms": 1790000410000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 179,
+   "t_ms": 1790000420000,
+   "value": 38.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 180,
+   "t_ms": 1790000420000,
+   "value": 90.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 181,
+   "t_ms": 1790000420000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 182,
+   "t_ms": 1790000420000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 183,
+   "t_ms": 1790000430000,
+   "value": 37.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 184,
+   "t_ms": 1790000430000,
+   "value": 91.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 185,
+   "t_ms": 1790000430000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 186,
+   "t_ms": 1790000430000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 187,
+   "t_ms": 1790000440000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 188,
+   "t_ms": 1790000440000,
+   "value": 93.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 189,
+   "t_ms": 1790000440000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 190,
+   "t_ms": 1790000440000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 191,
+   "t_ms": 1790000450000,
+   "value": 37.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 192,
+   "t_ms": 1790000450000,
+   "value": 94.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 193,
+   "t_ms": 1790000450000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 194,
+   "t_ms": 1790000450000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 195,
+   "t_ms": 1790000460000,
+   "value": 39.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 196,
+   "t_ms": 1790000460000,
+   "value": 96.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 197,
+   "t_ms": 1790000460000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 198,
+   "t_ms": 1790000460000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 199,
+   "t_ms": 1790000470000,
+   "value": 36.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 200,
+   "t_ms": 1790000470000,
+   "value": 96.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 201,
+   "t_ms": 1790000470000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 202,
+   "t_ms": 1790000470000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 203,
+   "t_ms": 1790000480000,
+   "value": 37.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 204,
+   "t_ms": 1790000480000,
+   "value": 96.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 205,
+   "t_ms": 1790000480000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 206,
+   "t_ms": 1790000480000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 207,
+   "t_ms": 1790000490000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 208,
+   "t_ms": 1790000490000,
+   "value": 96.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 209,
+   "t_ms": 1790000490000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 210,
+   "t_ms": 1790000490000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 211,
+   "t_ms": 1790000500000,
+   "value": 38.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 212,
+   "t_ms": 1790000500000,
+   "value": 97.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 213,
+   "t_ms": 1790000500000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 214,
+   "t_ms": 1790000500000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 215,
+   "t_ms": 1790000510000,
+   "value": 34.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 216,
+   "t_ms": 1790000510000,
+   "value": 97.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 217,
+   "t_ms": 1790000510000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 218,
+   "t_ms": 1790000510000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 219,
+   "t_ms": 1790000520000,
+   "value": 34.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 220,
+   "t_ms": 1790000520000,
+   "value": 97.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 221,
+   "t_ms": 1790000520000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 222,
+   "t_ms": 1790000520000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 223,
+   "t_ms": 1790000530000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 224,
+   "t_ms": 1790000530000,
+   "value": 97.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 225,
+   "t_ms": 1790000530000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 226,
+   "t_ms": 1790000530000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 227,
+   "t_ms": 1790000540000,
+   "value": 32.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 228,
+   "t_ms": 1790000540000,
+   "value": 98.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 229,
+   "t_ms": 1790000540000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 230,
+   "t_ms": 1790000540000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 231,
+   "t_ms": 1790000550000,
+   "value": 31.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 232,
+   "t_ms": 1790000550000,
+   "value": 98.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 233,
+   "t_ms": 1790000550000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 234,
+   "t_ms": 1790000550000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 235,
+   "t_ms": 1790000560000,
+   "value": 32.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 236,
+   "t_ms": 1790000560000,
+   "value": 98.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 237,
+   "t_ms": 1790000560000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 238,
+   "t_ms": 1790000560000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 239,
+   "t_ms": 1790000570000,
+   "value": 34.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 240,
+   "t_ms": 1790000570000,
+   "value": 98.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 241,
+   "t_ms": 1790000570000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 242,
+   "t_ms": 1790000570000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 243,
+   "t_ms": 1790000580000,
+   "value": 32.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 244,
+   "t_ms": 1790000580000,
+   "value": 99.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 245,
+   "t_ms": 1790000580000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 246,
+   "t_ms": 1790000580000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 247,
+   "t_ms": 1790000590000,
+   "value": 33.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 248,
+   "t_ms": 1790000590000,
+   "value": 99.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 249,
+   "t_ms": 1790000590000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 250,
+   "t_ms": 1790000590000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 251,
+   "t_ms": 1790000600000,
+   "value": 30.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 252,
+   "t_ms": 1790000600000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 253,
+   "t_ms": 1790000600000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 254,
+   "t_ms": 1790000600000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 255,
+   "t_ms": 1790000610000,
+   "value": 31.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 256,
+   "t_ms": 1790000610000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 257,
+   "t_ms": 1790000610000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 258,
+   "t_ms": 1790000610000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 260,
+   "t_ms": 1790000620000,
+   "value": 31.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 261,
+   "t_ms": 1790000620000,
+   "value": 100.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 262,
+   "t_ms": 1790000620000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 263,
+   "t_ms": 1790000620000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 264,
+   "t_ms": 1790000630000,
+   "value": 29.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 265,
+   "t_ms": 1790000630000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 266,
+   "t_ms": 1790000630000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 267,
+   "t_ms": 1790000630000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 268,
+   "t_ms": 1790000640000,
+   "value": 33.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 269,
+   "t_ms": 1790000640000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 270,
+   "t_ms": 1790000640000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 271,
+   "t_ms": 1790000650000,
+   "value": 32.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 272,
+   "t_ms": 1790000650000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 273,
+   "t_ms": 1790000650000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 274,
+   "t_ms": 1790000660000,
+   "value": 32.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 275,
+   "t_ms": 1790000660000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 276,
+   "t_ms": 1790000660000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 277,
+   "t_ms": 1790000670000,
+   "value": 29.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 278,
+   "t_ms": 1790000670000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 279,
+   "t_ms": 1790000670000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 280,
+   "t_ms": 1790000670000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 282,
+   "t_ms": 1790000680000,
+   "value": 31.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 283,
+   "t_ms": 1790000680000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 284,
+   "t_ms": 1790000680000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 285,
+   "t_ms": 1790000680000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 286,
+   "t_ms": 1790000690000,
+   "value": 33.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 287,
+   "t_ms": 1790000690000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 288,
+   "t_ms": 1790000690000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 289,
+   "t_ms": 1790000690000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 290,
+   "t_ms": 1790000700000,
+   "value": 31.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 291,
+   "t_ms": 1790000700000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 292,
+   "t_ms": 1790000700000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 293,
+   "t_ms": 1790000700000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 294,
+   "t_ms": 1790000710000,
+   "value": 34.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 295,
+   "t_ms": 1790000710000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 296,
+   "t_ms": 1790000710000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 297,
+   "t_ms": 1790000710000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 298,
+   "t_ms": 1790000720000,
+   "value": 34.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 299,
+   "t_ms": 1790000720000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 300,
+   "t_ms": 1790000720000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 301,
+   "t_ms": 1790000720000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 302,
+   "t_ms": 1790000730000,
+   "value": 33.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 303,
+   "t_ms": 1790000730000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 304,
+   "t_ms": 1790000730000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 305,
+   "t_ms": 1790000730000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 306,
+   "t_ms": 1790000740000,
+   "value": 36.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 307,
+   "t_ms": 1790000740000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 308,
+   "t_ms": 1790000740000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 309,
+   "t_ms": 1790000740000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 310,
+   "t_ms": 1790000750000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 311,
+   "t_ms": 1790000750000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 312,
+   "t_ms": 1790000750000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 313,
+   "t_ms": 1790000750000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 314,
+   "t_ms": 1790000760000,
+   "value": 37.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 315,
+   "t_ms": 1790000760000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 316,
+   "t_ms": 1790000760000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 317,
+   "t_ms": 1790000760000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 318,
+   "t_ms": 1790000770000,
+   "value": 36.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 319,
+   "t_ms": 1790000770000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 320,
+   "t_ms": 1790000770000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 321,
+   "t_ms": 1790000770000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 322,
+   "t_ms": 1790000780000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 323,
+   "t_ms": 1790000780000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 324,
+   "t_ms": 1790000780000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 325,
+   "t_ms": 1790000790000,
+   "value": 39.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 326,
+   "t_ms": 1790000790000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 327,
+   "t_ms": 1790000790000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 328,
+   "t_ms": 1790000790000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 329,
+   "t_ms": 1790000800000,
+   "value": 37.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 330,
+   "t_ms": 1790000800000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 331,
+   "t_ms": 1790000800000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 332,
+   "t_ms": 1790000800000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 333,
+   "t_ms": 1790000810000,
+   "value": 38.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 334,
+   "t_ms": 1790000810000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 335,
+   "t_ms": 1790000810000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 336,
+   "t_ms": 1790000810000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 337,
+   "t_ms": 1790000820000,
+   "value": 36.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 338,
+   "t_ms": 1790000820000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 339,
+   "t_ms": 1790000820000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 340,
+   "t_ms": 1790000820000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 342,
+   "t_ms": 1790000830000,
+   "value": 38.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 343,
+   "t_ms": 1790000830000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 344,
+   "t_ms": 1790000830000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 345,
+   "t_ms": 1790000830000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 346,
+   "t_ms": 1790000840000,
+   "value": 35.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 347,
+   "t_ms": 1790000840000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 348,
+   "t_ms": 1790000840000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 349,
+   "t_ms": 1790000840000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 350,
+   "t_ms": 1790000850000,
+   "value": 35.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 351,
+   "t_ms": 1790000850000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 352,
+   "t_ms": 1790000850000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 353,
+   "t_ms": 1790000850000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 354,
+   "t_ms": 1790000860000,
+   "value": 35.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 355,
+   "t_ms": 1790000860000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 356,
+   "t_ms": 1790000860000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 357,
+   "t_ms": 1790000860000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 358,
+   "t_ms": 1790000870000,
+   "value": 36.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 359,
+   "t_ms": 1790000870000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 360,
+   "t_ms": 1790000870000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 361,
+   "t_ms": 1790000870000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 362,
+   "t_ms": 1790000880000,
+   "value": 34.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 363,
+   "t_ms": 1790000880000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 364,
+   "t_ms": 1790000880000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 365,
+   "t_ms": 1790000880000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 366,
+   "t_ms": 1790000890000,
+   "value": 34.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 367,
+   "t_ms": 1790000890000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 368,
+   "t_ms": 1790000890000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 369,
+   "t_ms": 1790000890000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 370,
+   "t_ms": 1790000900000,
+   "value": 35.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 371,
+   "t_ms": 1790000900000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 372,
+   "t_ms": 1790000900000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 373,
+   "t_ms": 1790000900000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 374,
+   "t_ms": 1790000910000,
+   "value": 34.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 375,
+   "t_ms": 1790000910000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 376,
+   "t_ms": 1790000910000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 377,
+   "t_ms": 1790000910000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 378,
+   "t_ms": 1790000920000,
+   "value": 31.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 379,
+   "t_ms": 1790000920000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 380,
+   "t_ms": 1790000920000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 381,
+   "t_ms": 1790000920000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 382,
+   "t_ms": 1790000930000,
+   "value": 35.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 383,
+   "t_ms": 1790000930000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 384,
+   "t_ms": 1790000930000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 385,
+   "t_ms": 1790000930000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 386,
+   "t_ms": 1790000940000,
+   "value": 33.2
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 387,
+   "t_ms": 1790000940000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 388,
+   "t_ms": 1790000940000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 389,
+   "t_ms": 1790000940000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 390,
+   "t_ms": 1790000950000,
+   "value": 32.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 391,
+   "t_ms": 1790000950000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 392,
+   "t_ms": 1790000950000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 393,
+   "t_ms": 1790000950000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 394,
+   "t_ms": 1790000960000,
+   "value": 33.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 395,
+   "t_ms": 1790000960000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 396,
+   "t_ms": 1790000960000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 397,
+   "t_ms": 1790000960000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 398,
+   "t_ms": 1790000970000,
+   "value": 32.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 399,
+   "t_ms": 1790000970000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 400,
+   "t_ms": 1790000970000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 401,
+   "t_ms": 1790000970000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 402,
+   "t_ms": 1790000980000,
+   "value": 30.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 403,
+   "t_ms": 1790000980000,
+   "value": 99.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 404,
+   "t_ms": 1790000980000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 405,
+   "t_ms": 1790000980000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 406,
+   "t_ms": 1790000990000,
+   "value": 30.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 407,
+   "t_ms": 1790000990000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 408,
+   "t_ms": 1790000990000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 409,
+   "t_ms": 1790000990000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 410,
+   "t_ms": 1790001000000,
+   "value": 29.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 411,
+   "t_ms": 1790001000000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 412,
+   "t_ms": 1790001000000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 413,
+   "t_ms": 1790001000000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 414,
+   "t_ms": 1790001010000,
+   "value": 30.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 415,
+   "t_ms": 1790001010000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 416,
+   "t_ms": 1790001010000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 417,
+   "t_ms": 1790001010000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 418,
+   "t_ms": 1790001020000,
+   "value": 29.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 419,
+   "t_ms": 1790001020000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 420,
+   "t_ms": 1790001020000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 421,
+   "t_ms": 1790001020000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 422,
+   "t_ms": 1790001030000,
+   "value": 31.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 423,
+   "t_ms": 1790001030000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 424,
+   "t_ms": 1790001030000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 425,
+   "t_ms": 1790001030000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 426,
+   "t_ms": 1790001040000,
+   "value": 29.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 427,
+   "t_ms": 1790001040000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 428,
+   "t_ms": 1790001040000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 429,
+   "t_ms": 1790001040000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 430,
+   "t_ms": 1790001050000,
+   "value": 30.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 431,
+   "t_ms": 1790001050000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 432,
+   "t_ms": 1790001050000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 433,
+   "t_ms": 1790001050000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 434,
+   "t_ms": 1790001060000,
+   "value": 30.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 435,
+   "t_ms": 1790001060000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 436,
+   "t_ms": 1790001060000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 437,
+   "t_ms": 1790001060000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 438,
+   "t_ms": 1790001070000,
+   "value": 31.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 439,
+   "t_ms": 1790001070000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 440,
+   "t_ms": 1790001070000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 441,
+   "t_ms": 1790001070000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 443,
+   "t_ms": 1790001080000,
+   "value": 31.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 444,
+   "t_ms": 1790001080000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 445,
+   "t_ms": 1790001080000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 446,
+   "t_ms": 1790001080000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 447,
+   "t_ms": 1790001090000,
+   "value": 33.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 448,
+   "t_ms": 1790001090000,
+   "value": 99.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 449,
+   "t_ms": 1790001090000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 450,
+   "t_ms": 1790001090000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 451,
+   "t_ms": 1790001100000,
+   "value": 32.5
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 452,
+   "t_ms": 1790001100000,
+   "value": 99.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 453,
+   "t_ms": 1790001100000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 454,
+   "t_ms": 1790001100000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 455,
+   "t_ms": 1790001110000,
+   "value": 33.4
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 456,
+   "t_ms": 1790001110000,
+   "value": 99.6
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 457,
+   "t_ms": 1790001110000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "node.heartbeat",
+   "seq": 458,
+   "t_ms": 1790001110000,
+   "value": 1.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 459,
+   "t_ms": 1790001120000,
+   "value": 36.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 460,
+   "t_ms": 1790001120000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 461,
+   "t_ms": 1790001120000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 463,
+   "t_ms": 1790001130000,
+   "value": 91.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 464,
+   "t_ms": 1790001130000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 465,
+   "t_ms": 1790001130000,
+   "value": 3.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 467,
+   "t_ms": 1790001140000,
+   "value": 99.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 468,
+   "t_ms": 1790001140000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 469,
+   "t_ms": 1790001140000,
+   "value": 7.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 471,
+   "t_ms": 1790001150000,
+   "value": 94.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 472,
+   "t_ms": 1790001150000,
+   "value": 99.9
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 473,
+   "t_ms": 1790001150000,
+   "value": 2.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 475,
+   "t_ms": 1790001160000,
+   "value": 35.3
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 476,
+   "t_ms": 1790001160000,
+   "value": 99.8
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 477,
+   "t_ms": 1790001160000,
+   "value": 0.0
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "cpu.usage_pct",
+   "seq": 479,
+   "t_ms": 1790001170000,
+   "value": 38.1
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "disk.used_pct",
+   "seq": 480,
+   "t_ms": 1790001170000,
+   "value": 99.7
+  },
+  {
+   "disposition": "explicitly_dropped",
+   "metric": "net.tx_errors",
+   "seq": 481,
+   "t_ms": 1790001170000,
+   "value": 0.0
+  }
+ ],
+ "explicit_drop_entries": [
+  {
+   "bytes_freed": 169,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0003",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 169,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0004",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 152,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0005",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 152,
+   "detail": "bucket [1789999980000,1790000040000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0006",
+   "interval": [
+    1789999980000,
+    1790000040000
+   ],
+   "lost_seqs": [
+    5,
+    9,
+    13,
+    17,
+    21,
+    25
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0007",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0008",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0009",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    48
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000040000,1790000100000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0010",
+   "interval": [
+    1790000040000,
+    1790000100000
+   ],
+   "lost_seqs": [
+    29,
+    33,
+    37,
+    41,
+    45,
+    49
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0011",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    50,
+    54,
+    58,
+    62,
+    66,
+    70
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0012",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    51,
+    55,
+    59,
+    63,
+    67,
+    71
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0013",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    52,
+    56,
+    60,
+    64,
+    68,
+    72
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000100000,1790000160000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0014",
+   "interval": [
+    1790000100000,
+    1790000160000
+   ],
+   "lost_seqs": [
+    53,
+    57,
+    61,
+    65,
+    69,
+    73
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 158,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0015",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    74,
+    78,
+    82,
+    86,
+    90,
+    94
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 171,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0016",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    75,
+    79,
+    83,
+    87,
+    91,
+    95
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0017",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    76,
+    80,
+    84,
+    88,
+    92,
+    96
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 154,
+   "detail": "bucket [1790000160000,1790000220000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0018",
+   "interval": [
+    1790000160000,
+    1790000220000
+   ],
+   "lost_seqs": [
+    77,
+    81,
+    85,
+    89,
+    93,
+    97
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0019",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    98,
+    102,
+    106,
+    110,
+    114,
+    118
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 176,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0020",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    99,
+    103,
+    107,
+    111,
+    115,
+    119
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0021",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    100,
+    104,
+    108,
+    112,
+    116,
+    120
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000220000,1790000280000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0022",
+   "interval": [
+    1790000220000,
+    1790000280000
+   ],
+   "lost_seqs": [
+    101,
+    105,
+    109,
+    113,
+    117,
+    121
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0023",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [
+    122,
+    126,
+    130,
+    134,
+    138,
+    142
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0024",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [
+    123,
+    127,
+    131,
+    135,
+    139,
+    143
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0025",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [
+    124,
+    128,
+    132,
+    136,
+    140,
+    144
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000280000,1790000340000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0026",
+   "interval": [
+    1790000280000,
+    1790000340000
+   ],
+   "lost_seqs": [
+    125,
+    129,
+    133,
+    137,
+    141,
+    145
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0027",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [
+    146,
+    150,
+    154,
+    158,
+    163,
+    167
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0028",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [
+    147,
+    151,
+    155,
+    159,
+    164,
+    168
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0029",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [
+    148,
+    152,
+    156,
+    160,
+    165,
+    169
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000340000,1790000400000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0030",
+   "interval": [
+    1790000340000,
+    1790000400000
+   ],
+   "lost_seqs": [
+    149,
+    153,
+    157,
+    161,
+    166,
+    170
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0031",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    171,
+    175,
+    179,
+    183,
+    187,
+    191
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0032",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    172,
+    176,
+    180,
+    184,
+    188,
+    192
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0033",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    173,
+    177,
+    181,
+    185,
+    189,
+    193
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000400000,1790000460000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0035",
+   "interval": [
+    1790000400000,
+    1790000460000
+   ],
+   "lost_seqs": [
+    174,
+    178,
+    182,
+    186,
+    190,
+    194
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0036",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [
+    195,
+    199,
+    203,
+    207,
+    211,
+    215
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0037",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [
+    196,
+    200,
+    204,
+    208,
+    212,
+    216
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0038",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [
+    197,
+    201,
+    205,
+    209,
+    213,
+    217
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000460000,1790000520000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0039",
+   "interval": [
+    1790000460000,
+    1790000520000
+   ],
+   "lost_seqs": [
+    198,
+    202,
+    206,
+    210,
+    214,
+    218
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0040",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [
+    219,
+    223,
+    227,
+    231,
+    235,
+    239
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0041",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [
+    220,
+    224,
+    228,
+    232,
+    236,
+    240
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0042",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [
+    221,
+    225,
+    229,
+    233,
+    237,
+    241
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000520000,1790000580000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0043",
+   "interval": [
+    1790000520000,
+    1790000580000
+   ],
+   "lost_seqs": [
+    222,
+    226,
+    230,
+    234,
+    238,
+    242
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0044",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [
+    243,
+    247,
+    251,
+    255,
+    260,
+    264
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0045",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [
+    244,
+    248,
+    252,
+    256,
+    261,
+    265
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0046",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [
+    245,
+    249,
+    253,
+    257,
+    262,
+    266
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000580000,1790000640000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0047",
+   "interval": [
+    1790000580000,
+    1790000640000
+   ],
+   "lost_seqs": [
+    246,
+    250,
+    254,
+    258,
+    263,
+    267
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0048",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [
+    268,
+    271,
+    274,
+    277,
+    282,
+    286
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0049",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [
+    269,
+    272,
+    275,
+    278,
+    283,
+    287
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0050",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [
+    270,
+    273,
+    276,
+    279,
+    284,
+    288
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 145,
+   "detail": "bucket [1790000640000,1790000700000) evicted under aggregate quota 9000B; 3 source seq(s) lose their last representation",
+   "drop_id": "DROP-0051",
+   "interval": [
+    1790000640000,
+    1790000700000
+   ],
+   "lost_seqs": [
+    280,
+    285,
+    289
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0052",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    290,
+    294,
+    298,
+    302,
+    306,
+    310
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 164,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0053",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    291,
+    295,
+    299,
+    303,
+    307,
+    311
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0054",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    292,
+    296,
+    300,
+    304,
+    308,
+    312
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000700000,1790000760000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0055",
+   "interval": [
+    1790000700000,
+    1790000760000
+   ],
+   "lost_seqs": [
+    293,
+    297,
+    301,
+    305,
+    309,
+    313
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0056",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    314,
+    318,
+    322,
+    325,
+    329,
+    333
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0057",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    315,
+    319,
+    323,
+    326,
+    330,
+    334
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 155,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 5 source seq(s) lose their last representation",
+   "drop_id": "DROP-0058",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    316,
+    320,
+    327,
+    331,
+    335
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000760000,1790000820000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0059",
+   "interval": [
+    1790000760000,
+    1790000820000
+   ],
+   "lost_seqs": [
+    317,
+    321,
+    324,
+    328,
+    332,
+    336
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0060",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    337,
+    342,
+    346,
+    350,
+    354,
+    358
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0061",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    338,
+    343,
+    347,
+    351,
+    355,
+    359
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0062",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    339,
+    344,
+    348,
+    352,
+    356,
+    360
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000820000,1790000880000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0063",
+   "interval": [
+    1790000820000,
+    1790000880000
+   ],
+   "lost_seqs": [
+    340,
+    345,
+    349,
+    353,
+    357,
+    361
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0064",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    362,
+    366,
+    370,
+    374,
+    378,
+    382
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0065",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    363,
+    367,
+    371,
+    375,
+    379,
+    383
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0066",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    364,
+    368,
+    372,
+    376,
+    380,
+    384
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000880000,1790000940000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0067",
+   "interval": [
+    1790000880000,
+    1790000940000
+   ],
+   "lost_seqs": [
+    365,
+    369,
+    373,
+    377,
+    381,
+    385
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 178,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0068",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    386,
+    390,
+    394,
+    398,
+    402,
+    406
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0069",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    387,
+    391,
+    395,
+    399,
+    403,
+    407
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0070",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    388,
+    392,
+    396,
+    400,
+    404,
+    408
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790000940000,1790001000000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0071",
+   "interval": [
+    1790000940000,
+    1790001000000
+   ],
+   "lost_seqs": [
+    389,
+    393,
+    397,
+    401,
+    405,
+    409
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0072",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    410,
+    414,
+    418,
+    422,
+    426,
+    430
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0073",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    411,
+    415,
+    419,
+    423,
+    427,
+    431
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0074",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    412,
+    416,
+    420,
+    424,
+    428,
+    432
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001000000,1790001060000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0075",
+   "interval": [
+    1790001000000,
+    1790001060000
+   ],
+   "lost_seqs": [
+    413,
+    417,
+    421,
+    425,
+    429,
+    433
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 165,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0076",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [
+    434,
+    438,
+    443,
+    447,
+    451,
+    455
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0077",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [
+    435,
+    439,
+    444,
+    448,
+    452,
+    456
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0078",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [
+    436,
+    440,
+    445,
+    449,
+    453,
+    457
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001060000,1790001120000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0079",
+   "interval": [
+    1790001060000,
+    1790001120000
+   ],
+   "lost_seqs": [
+    437,
+    441,
+    446,
+    450,
+    454,
+    458
+   ],
+   "metric": "node.heartbeat",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 177,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0080",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [
+    459,
+    463,
+    467,
+    471,
+    475,
+    479
+   ],
+   "metric": "cpu.usage_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 164,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0081",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [
+    460,
+    464,
+    468,
+    472,
+    476,
+    480
+   ],
+   "metric": "disk.used_pct",
+   "reason": "quota_eviction"
+  },
+  {
+   "bytes_freed": 160,
+   "detail": "bucket [1790001120000,1790001180000) evicted under aggregate quota 9000B; 6 source seq(s) lose their last representation",
+   "drop_id": "DROP-0082",
+   "interval": [
+    1790001120000,
+    1790001180000
+   ],
+   "lost_seqs": [
+    461,
+    465,
+    469,
+    473,
+    477,
+    481
+   ],
+   "metric": "net.tx_errors",
+   "reason": "quota_eviction"
+  }
+ ],
+ "fully_accounted": true,
+ "total_metric_samples": 720
+}
